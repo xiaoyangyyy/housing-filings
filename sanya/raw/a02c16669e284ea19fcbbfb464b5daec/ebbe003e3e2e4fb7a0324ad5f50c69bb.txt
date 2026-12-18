@@ -1,0 +1,41 @@
+Title: ebbe003e3e2e4fb7a0324ad5f50c69bb.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202109/a02c16669e284ea19fcbbfb464b5daec/files/ebbe003e3e2e4fb7a0324ad5f50c69bb.xlsx
+
+Published Time: Wed, 12 Jan 2022 01:01:01 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[住宅](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202109/a02c16669e284ea19fcbbfb464b5daec/files/ebbe003e3e2e4fb7a0324ad5f50c69bb.xlsx)  
+[Sheet1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202109/a02c16669e284ea19fcbbfb464b5daec/files/ebbe003e3e2e4fb7a0324ad5f50c69bb.xlsx)
+
+* * *
+
+# [Sheet 1: _住宅_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202109/a02c16669e284ea19fcbbfb464b5daec/files/ebbe003e3e2e4fb7a0324ad5f50c69bb.xlsx)
+附件2
+**海南建宏投资有限公司新建商品房销售价目表**
+楼盘（项目）名称：三亚·星域A地块7#楼住宅 销售企业名称：海南建宏投资有限公司
+楼号 单元 房号 房屋总层 房屋楼层 户型 建筑面积  
+（米²）毛坯价  
+（元/米²）毛坯总价（元）装修价  
+（元/米²）房屋销售总价（元/套）销售状态 备注
+7#2 2203 30 22 2房2厅 82.05//28444 2333830 未售
+平均销售单价 28444元/㎡
+
+* * *
+
+# [Sheet 2: _Sheet1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202109/a02c16669e284ea19fcbbfb464b5daec/files/ebbe003e3e2e4fb7a0324ad5f50c69bb.xlsx)
+附件2
+海南建宏投资有限公司商品住宅销售价目表
+楼盘（项目）名称：三亚·星域A地块7#楼住宅 销售企业名称：海南建宏投资有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积  
+（米²）****毛坯价  
+（元/米²）****毛坯总价（元）****装修价  
+（元/米²）****房屋销售总价（元/套）****销售状态****备注**
+7#2203 30 22 2房2厅 82.05//28444 2333830 未售
+小计 82.05 2333830.2 均价28444

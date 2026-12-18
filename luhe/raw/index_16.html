@@ -1,0 +1,871 @@
+<html><head>
+<meta charset="utf-8">
+<title>住房保障信息动态_陆河县人民政府门户网站</title>
+<meta name="Keywords" content="陆河县人民政府门户网站,陆河县县长,广东,汕尾,陆河,政府,GOV,SHANWEI,luhe,县长信箱,陆河要闻,政务服务,在线访谈,政策,政策解读,公报,文件,政府权责清单,文件解读,督查,新闻发布会,走进陆河,数据开放,民生,政府工作报告,权责清单,重点领域,公示公告">
+<meta name="description" content="陆河县人民政府门户网站由陆河县人民政府办公室主办，陆河县政府网站管理中心承办。">
+<meta name="SiteName" content="陆河县人民政府门户网">
+<meta name="SiteDomain" content="www.luhe.gov.cn">
+<meta name="SiteIDCode" content="4415230001">
+<meta name="ColumnName" content="住房保障信息动态">
+<meta name="ColumnDescription" content="发布住房保障信息动态信息">
+<meta name="Columnkeywords" content="住房信息、动态信息">
+<meta name="ColumnType" content="工作动态">
+<link href="css/list.css" rel="stylesheet">
+<link href="css/page.css" rel="stylesheet" type="text/css">
+<script language="javascript" type="text/javascript" src="js/page.js"></script>
+<link href="css/common.css" rel="stylesheet">
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script src="js/common.js" type="text/javascript"></script>
+<script type="text/javascript">	
+
+	$(document).ready(function(){
+		$(".con-left a").each(function(){
+			if($.trim($(this).text())==$.trim($(".div1").text())){
+				$(this).addClass("linow");
+			}
+		})
+	})//改变背景色/背景图片;
+
+          $(function(){
+            //获取当前栏目发布稿件数，页数
+              var myDate = new Date();
+              $.ajax({
+                url:'/postmeta/c/1034.json?'+myDate.getTime(),
+                async:false,
+                datatype:'json',
+                success:function(data){
+                  var pageCount=Math.ceil(data.publish_count/data.post_per_page);
+                  var pageRed=" 第 "+$(".current a").text()+" 页 转"
+                  +"<input name=\"pagination_input\" id=\"pagination_input\">页"
+                  +"<a href=\"#\" onclick=\"pagination_go()\">GO</a>"  
+                  +"共 "+data.publish_count+" 条 共 "+pageCount+" 页<span id=\"pageTotal\" style=\"display:none;\">"+pageCount+"</span>";
+                  $("#pageRed").html(pageRed);
+                }
+              });
+
+                });
+</script>
+</head><body>
+             <!--头部-->
+       
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>陆河县人民政府门户网站</title>
+<link rel="stylesheet" type="text/css" href="/css/topBottom.css">
+<link rel=" stylesheet" href="//g.alicdn.com/de/prismplayer/2.7.4/skins/default/aliplayer-min.css">
+<script charset="utf-8" type="text/javascript" src="//g.alicdn.com/de/prismplayer/2.7.4/aliplayer-min.js"></script>
+
+</head>
+
+<body>
+<div class="head">
+<div class="head-top">
+<div class="logo">
+<a href="http://www.luhe.gov.cn/luhe/index.html" target="_parent"><img src="/images/logo.png" alt=""></a>
+
+		</div>
+		<div class="searchWrap">
+      <script>
+			 function checkSubmit(){
+			 if(document.getElementById('keywords').value==''||document.getElementById('keywords').value=='请输入您要搜索的关键字')
+				alert('请输入关键字！');
+			 else
+				document.pageform.submit();
+			 }
+        </script>
+         <form class="search" name="pageform" method="get" action="http://search.gd.gov.cn/search/local_msg/660004" id="pageform" target="_blank">
+            <input type="text" value="请输入您要搜索的关键字" onblur="if(this.value==''){this.value='请输入您要搜索的关键字'}" maxlength="50" id="keywords" onFocus="this.value=''" name="keywords" class="search_text fl"><img src="images/searchbtn.png" onClick="checkSubmit();" style="cursor:pointer;">
+         </form>
+		</div>
+		<div id="div1" class="div1">
+    <ul>
+        <li><img src="/luhe/images/ipv.png"></li>
+        <li class="zzzs" style="float:left;cursor: pointer;"><a id="slh" title="长者助手">长者助手</a></li>
+        <li class="wzab" style="float:left;margin-right:20px;"><a id="wza" target="_self" href="javascript:void(0)" title="无障碍">无障碍</a></li>
+    </ul>
+</div>
+<style>    
+	.div1{    
+	  height: 30px;
+    position: absolute;
+    margin-left: 175px;
+    top: 6px;
+    left: 50%;
+	}
+    .div1 li a{color:#0B66AA;}
+    .div1 li.zzzs {
+    background: url(https://www.shanwei.gov.cn/images/zzzsico.png) no-repeat 0px;
+    }
+    .div1 li.wzab {
+    background: url(https://www.shanwei.gov.cn/images/top_ico_02.png) no-repeat 0px;
+    }
+    .div1 li {
+           float: left;
+    padding-left: 35px;
+    color: #0B66AA;
+    font-size: 14px;
+    height: 24px;
+    line-height: 22px;
+    padding-right: 10px;
+    }
+</style>
+<script src="//service.gd.gov.cn/wza/wza.js?app=www.luhe.gov.cn"></script>
+<script src="https://slhsrv.southcn.com/wza/slh.js?app=www.luhe.gov.cn"></script>
+<script>
+    // IE8 兼容配置 
+window.onload = function() { 
+cnillWzaInstance.startInit("https://www.shanwei.gov.cn/js/cnill_polyfill.swf"); 
+}
+document.getElementById("wza").onclick = function() { 
+// 执行实例的init方法 
+cnillWzaInstance.init(); 
+// cnillWzaInstance为全局变量 
+}
+    // 适老化
+    document.getElementById("slh").onclick = function() {
+        // 执行实例的init方法
+        slhInstance.init();  // cnillWzaInstance为全局变量
+    }
+</script>
+		<div class="cl"></div>
+	</div>
+
+	<div class="navWrap">
+		<div class="nav">
+			<li><a href="http://www.luhe.gov.cn/luhe/index.html" target="_parent">首页</a></li><li class="split"></li>
+           
+ 			<li><a href="http://www.luhe.gov.cn/luhe/jjlh/index.html" target="_parent">聚焦陆河</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/zwgk/index.html" target="_parent">政务公开</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.gdzwfw.gov.cn/portal/index?region=441523" target="_parent">政务服务</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/hdjl/index.html" target="_parent">互动交流</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/zjlh/index.html" target="_parent">走进陆河</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/ztzl/index.html" target="_parent">专题专栏</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/bmzb/index.html" target="_parent">部门镇办</a></li>
+  
+
+			</div>
+	</div>
+    <div class="top_cen">
+    	<ul>
+        	<li class="ico1"><a href="http://www.shanwei.gov.cn/" target="_blank"><span></span>市政府网</a></li>
+            <li class="ico2"><span></span>政务微信
+            	<div class="ico2_div"><img src="/images/wx.jpg"></div>
+            </li>
+           <!-- <li class="ico3"><span></span>政务微博
+            	<div class="ico3_div"><img src="/luhe/xhtml/images/wx.jpg"></div>
+            </li>-->
+        </ul>
+        <div class="cl"></div>
+    </div>
+</div>
+</body>
+</html>
+      <div class="cen-main mar_list">
+        <div class="cen-div color">
+          <div class="con_title_left fl_left">
+            <div class="title font24 padd-b">
+              <div class="list_left_title" style="font-size:24px;" id="parent">
+              </div>
+                <script type="text/javascript">
+          $(function(){
+            $.ajax({
+             url: "/postmeta/c/1029.json",
+             async:false,
+             success: function(data){
+               console.log(data);
+                    $("#parent").append(data.name);
+                      }
+         });
+    });
+              </script>
+            </div>
+            <span><img src="images/wz.png" class="mar_right fl padd-r">您现在所在的位置 : </span>
+            <a href="http://www.luhe.gov.cn/">首页</a>&#160;&gt;&#160;<a href="http://www.luhe.gov.cn/luhe/">陆河县人民政府门户网站</a>&#160;&gt;&#160;<a href="http://www.luhe.gov.cn/luhe/lhzdly/">重点领域信息公开</a>&#160;&gt;&#160;<a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/">保障性住房</a>&#160;&gt;&#160;<a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/">住房保障信息动态</a>
+            <div class="div1" style="display:none;">
+              住房保障信息动态
+            </div>
+          </div>
+          <div class="cen-div-1 mar-t">
+            <div class="con-left fl menu" id="menu2">
+              
+            </div>
+              <script type="text/javascript">
+
+          $(function(){
+            var list='<ul>';
+            $.ajax({
+             url: "/postmeta/i/1029.json",
+             async:false,
+             success: function(data){
+   
+
+               var info="<ul>"
+               for(var i=0;i<data.children.length;i++){
+            if(data.children[i].id!=71 && data.children[i].name!='扶贫资金政策专栏')
+            {
+                        if(data.children[i].jump_url!="")
+                        {
+
+                          info+= '<li><a href="'+data.children[i].jump_url+'" target="_parent" title='+data.children[i].name+' >'+data.children[i].name +' </a></li>';
+                        }
+                        else if(data.children[i].id==1034)
+                      {
+
+                        info+= '<li><a href="/'+data.children[i].pub_point+'" target="_parent" class= "linow" title='+data.children[i].name+' >'+data.children[i].name +' </a></li>';
+                      }
+                      else{
+                        info+= '<li><a href="/'+data.children[i].pub_point+'" target="_parent" title='+data.children[i].name+' >'+data.children[i].name +'</a></li>';
+                          }
+              }
+
+               }
+                 info+='</ul>';
+                        $("#menu2").append(info);
+                     }
+                   
+         });
+    });
+              </script>
+            <div class="con-right fr">
+             
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_802172.html" target="_blank">省住房城乡建设厅：以更高标准推进城市更新乡村振兴</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2022-02-22</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_338109.html" target="_blank">省住建厅晒出2018成绩单：棚改安置住房3.45万套</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2019-02-25</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_799056.html" target="_blank">我省提前超额完成2021年度住房保障目标任务</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2022-02-10</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_796984.html" target="_blank">一图读懂！全国住房和城乡建设工作会议</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2022-01-29</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_338108.html" target="_blank">深圳今年供应人才和保障性住房3.4万套</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2019-02-12</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_794809.html" target="_blank">广东去年开工改造超1500个老旧小区</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2022-01-21</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_791479.html" target="_blank">县住建局开展疫情防控检查工作</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2022-01-10</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_788504.html" target="_blank">数字住房（粤安居）建设成果亮相首届数字政府建设峰会</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-12-29</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_785380.html" target="_blank">广东省人民政府办公厅关于加快发展保障性租赁住房的实施意见</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-12-17</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_780826.html" target="_blank">11月26日，县住建局召开陆河县房地产市场秩序专项整治工作会议</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-12-06</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_777795.html" target="_blank">住房和城乡建设部：对保障性租赁住房发展情况实施监测评价</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-11-23</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_338106.html" target="_blank">2018年全国棚户区改造开工626万套</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2019-01-31</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_774883.html" target="_blank">《陆河县经济适用住房上市交易管理办法》批前公示</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-11-11</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_773691.html" target="_blank">住房和城乡建设部召开发展保障性租赁住房工作现场会</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-11-05</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_770139.html" target="_blank">住房和城乡建设部等8部门关于持续整治规范房地产市场秩序的通知</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-10-25</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_338104.html" target="_blank">深入贯彻习近平总书记视察广东重要讲话精神在更高起点更高层次更高目标上推动住房城乡建设事业新发展</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2019-01-17</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_338101.html" target="_blank">广东省住房和城乡建设厅对揭阳市惠来县公租房建设分配滞后问题开展约谈</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2019-01-06</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_765134.html" target="_blank">关于廉租房申请家庭情况的公示</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-10-12</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_763787.html" target="_blank">2021年9月29日，县住建局召开国庆节期间物业管理区域疫情防控、房屋使用安全工作会议</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2021-10-08</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                              <div class="list_div mar-top2">
+                  <div class="list-right_title fon_1">
+                    <a href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/content/post_338100.html" target="_blank">一图看懂我省住房保障工作</a>
+                   
+                  </div>
+                  <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px; color:#9E9E9E;">
+                    <tr>
+                      <td width="50%" align="left">发布时间：
+                        2018-12-26</td>
+                      <td width="50%" align="right"><span class="column-name">
+                      住房保障信息动态
+                        </span></td>
+                    </tr>
+                  </table>
+                </div>
+                          
+
+              <div class="fany">
+                <div class="page_num">
+                 
+                  <div id="page_div">
+                                   <div class="pagination_index_num first">
+                     <span class="arrow">
+                       <a class="first" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index.html">  第一页</a>
+                     </span>
+                   </div>
+                                   <div class="pagination_index_num prev">
+                     <span class="arrow">
+                       <a class="prev" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index_15.html">  上一页</a>
+                     </span>
+                   </div>
+                                   <div class="pagination_index_num normal">
+                     <span class="arrow">
+                       <a class="normal" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index_14.html">  14</a>
+                     </span>
+                   </div>
+                                   <div class="pagination_index_num normal">
+                     <span class="arrow">
+                       <a class="normal" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index_15.html">  15</a>
+                     </span>
+                   </div>
+                                   <div class="pagination_index_num current">
+                     <span class="arrow">
+                       <a class="current" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index_16.html">  16</a>
+                     </span>
+                   </div>
+                                   <div class="pagination_index_num normal">
+                     <span class="arrow">
+                       <a class="normal" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index_17.html">  17</a>
+                     </span>
+                   </div>
+                                   <div class="pagination_index_num normal">
+                     <span class="arrow">
+                       <a class="normal" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index_18.html">  18</a>
+                     </span>
+                   </div>
+                                   <div class="pagination_index_num next">
+                     <span class="arrow">
+                       <a class="next" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index_17.html">  下一页</a>
+                     </span>
+                   </div>
+                                   <div class="pagination_index_num last">
+                     <span class="arrow">
+                       <a class="last" href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/index_20.html">  最后一页</a>
+                     </span>
+                   </div>
+                                <script>
+                      $('div[name ="current_div"]').attr("class","pagination_index_num currentIndex");       
+                 </script>
+
+                 <div id="pageRed" class="pagination_index_last">
+                       
+                    </div>
+ 
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="clear">
+             
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+<script>(function(u){if((u.indexOf("iP")>-1||u.indexOf("Android")>-1)&&document.location.href!="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/mindex_16.html"){document.location.href="http://www.luhe.gov.cn/luhe/lhzdly/bzxzf/zfbxxxdt/mindex_16.html"}})(window.navigator.userAgent);</script>
+
+  
+         <!--脚部-->
+          <link rel="stylesheet" type="text/css" href="http://www.shanwei.gov.cn/audiojs/display.css">
+<link rel="stylesheet" type="text/css" href="/css/topBottom.css">
+  <style type="text/css">
+  .footer table{font-size:  14px;}
+</style>
+<div class="footer">
+    <div class="bottomWrap">
+        <div class="bottom">
+            <table width="100%" height="100">
+                <tr>
+                    <td align="content"><script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript src='http://dcs.conac.cn/js/20/300/0994/60100220/CA203000994601002200003.js' type='text/javascript'%3E%3C/script%3E"));</script></td>
+                     <td align="center"><img src="/images/foot_wza.png" title="适老化无障碍服务" alt="适老化无障碍服务"></td>
+                    <td align="center">
+                      <p><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44152302000010" target="_blank"><img src="/images/ga.png" width="18" height="20">粤公网安备44152302000010号</a>&#160;&#160;&#160;&#160;&#160;&#160;备案号：<a href="http://beian.miit.gov.cn/" target="_blank">粤ICP备05026195号</a>&#160;&#160;&#160;&#160;&#160;&#160;网站标识码：4415230001</p>
+                        <p>主办：陆河县人民政府办公室&#160;&#160;&#160;&#160;&#160;&#160;承办：陆河县政府网站管理中心</p>
+                      <p>[建议屏幕分辨率：1366×768 IE8.0以上版本浏览器] &#160;&#160;&#160;&#160;&#160;&#160;
+                                                      <a href="http://www.luhe.gov.cn/luhe/ymys/bottom/content/post_407705.html" target="_blank">网站地图</a>
+                         &#160;&#160;&#160;&#160;&#160;&#160;
+                                                     <a href="http://www.luhe.gov.cn/luhe/ymys/bottom/content/post_326161.html" target="_blank">联系我们</a>
+                        &#160;&#160;&#160;&#160;
+                          </p>
+                  </td>
+                    <td align="center"><script id="_jiucuo_" sitecode="4415230001" src="/js/jiucuo.js"></script></td>
+                    
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>
+<div style="display:none">
+    <script>window.NFCMS_SITE_ID=660004;window.NFCMS_PUB_TYPE="cat";window.NFCMS_CAT_ID="1034";</script><script src="//statistics.gd.gov.cn/scripts/s.js?t=1797298061" async></script>
+     <span id="NFCMS-SITE-VISIT-15">-</span><script>setTimeout(function(){var s = document.createElement("script");s.type = "text/javascript";s.src = "//statistics.gd.gov.cn/jsonp/site/sum?site=660004&callback=NFCMS_CB_SITE_VISIT_15&t=" + Math.random().toString(35).substr(2);window.NFCMS_CB_SITE_VISIT_15 = function(data){document.getElementById("NFCMS-SITE-VISIT-15").innerHTML = data.count;document.body.removeChild(s);};document.body.appendChild(s);}, 10);</script>
+            
+</div>
+<style>
+         .alert-mengban{position: fixed;top: 0px;left: 0px;z-index: 1000;background: #000000;opacity: 0.8 !important;filter: alpha(opacity=80) !important;width: 100%;height: 100%;display: none;}
+        .alert-warning{position: fixed;left: 50%;top:-400px;margin-left:-300px; width: 600px;height: 160px;background:#fff;z-index: 1001;display: none;}
+        .alert-delete{width: 100%;height: 38px;position: relative;}
+
+        .alert-delete span{position: absolute;top:10px;right: 10px; width: 19px;height: 19px; center center no-repeat;cursor:pointer;}
+        .alert-wzsm{width: 560px;height: 30px;margin: 0px auto 0; line-height: 35px;font-size: 18px;color: #000;text-align: center;font-family:"Microsoft YaHei"; padding-bottom: 15px;}
+        .alert-wzsm p{font-size:18px;font-family:"Microsoft YaHei";}
+        .alert-footer{width: 100%; font-size: 16px;color: #000;}
+        .alert-footer span{cursor: pointer;float: left;font-family:"Microsoft YaHei";}
+        .continue{width: 124px;height: 30px;display:inline-table; background-color:#347bd7;border:2px solid;border-radius:25px; color:#FFFFFF; text-align:center; line-height:30px;}
+        .fangqi{line-height: 30px;font-size: 16px;color: #347bd7;margin-left: 30px;}
+        .xuanze{width: 210px;height: 42px;margin: 13px auto 0;}
+
+
+        @media only screen and (max-width: 414px) {
+            .alert-warning{position: fixed;left:2%;top:-400px;margin-left:0; width: 96%;height: auto;background: #fff;background-size: 100%; z-index: 1001;}
+            .alert-wzsm{width: 80%;height: auto;margin: 15px auto 0; line-height: 28px;font-size: 18px;color: #000;text-align: center; }
+            .alert-wzsm p{font-size:18px;}
+            .alert-footer{width: 100%; height: 70px;line-height: 70px;font-size: 18px;color: white;margin-top: 10px;}
+            .continue{ width: 124px;height: 30px;background-size: 100%; display:inline-table; background-color:#000099;}
+
+        }
+        .alert-mengban {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;
+    background: #ccc;
+    opacity: 0.8 !important;
+    filter: alpha(opacity=80) !important;
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+
+    </style>
+<a id="hash" href="javascript:void(0)" onclick="return false;"></a>
+	<div class="alert-warning">
+	          <div class="alert-delete">
+		   <span id="closets"></span>
+		</div>	
+		<div class="alert-wzsm">
+			<p>您访问的链接即将离开“陆河县人民政府”门户网站，是否继续？</p>
+			<p id="outUrl" style="display: none"></p>
+		</div>
+		<div class="alert-footer">		
+		     <div class="xuanze">
+                              <span class="continue" onclick="window.open(outUrl.innerText);document.getElementById('closets').click();">继续访问</span>	
+			<span class="fangqi">放弃</span>	
+		     </div>
+		</div>
+
+	</div>
+	<div class="alert-mengban"></div>
+
+<div class="Whidden" style="display:none">
+
+</div>
+
+
+<script>
+
+$("a").each(function(){
+    var htm=$(this).html();
+    $(this).click(function(){
+		if(this.href!=""&&this.href.toLowerCase().indexOf("javascript")==-1&&this.href.toLowerCase().indexOf("ysqgk.gd.gov.cn")==-1&&this.href.toLowerCase().indexOf("live.cloud.gd.gov.cn")==-1&&this.href.toLowerCase().indexOf("www.shanwei.gov.cn")==-1&&this.href.toLowerCase().indexOf("www.luhe.gov.cn")==-1&&this.href.toLowerCase().indexOf("luhe.gov.cn")==-1&&this.href.toLowerCase().indexOf("zxft.luhe.gov.cn")==-1&&this.href.toLowerCase().indexOf("swsadmin.shanwei.gov.cn")==-1&&this.href.toLowerCase().indexOf("javascript:next")==-1){
+
+		document.getElementById('outUrl').innerText=this.href;
+	          document.getElementById('hash').click();
+		$(".alert-mengban").fadeIn(200);
+		$(".alert-warning").delay(200).show().animate({top:"200px"}, 300);
+		$("#closets,.fangqi,.alert-mengban").click(function() {
+			$(".alert-warning").animate({top:"-400px"}, 200).hide(300);
+			$(".alert-mengban").delay(300).fadeOut(300);
+		});
+		$(".continue").click(function(){			
+		       $(".alert-warning").hide(200);
+	                 $(".alert-mengban").delay(200).fadeOut(200);
+		})
+		
+
+		return false;
+
+		}
+        });
+    });
+
+
+
+$("select").on("change",function () {
+ var opVal = $(this).find("option:selected").val();
+ 
+ if(isNaN(opVal)&&opVal!=""&&opVal.toLowerCase().indexOf("javascript")==-1&&this.href.toLowerCase().indexOf("www.shanwei.gov.cn")==-1&&opVal.toLowerCase().indexOf("luhe.gov.cn")==-1&&this.href.toLowerCase().indexOf("www.luhe.gov.cn")==-1&&this.href.toLowerCase().indexOf("zxft.luhe.gov.cn")==-1&&this.href.toLowerCase().indexOf("swsadmin.shanwei.gov.cn")==-1&&opVal.toLowerCase().indexOf("javascript:next")==-1){
+
+                document.getElementById('outUrl').innerText=opVal;
+                document.getElementById('hash').click();
+                $(".alert-mengban").fadeIn(200);
+                $(".alert-warning").delay(200).show().animate({top:"200px"}, 300);
+                $("#closets,.fangqi,.alert-mengban").click(function() {
+                    $(".alert-warning").animate({top:"-400px"}, 200).hide(300);
+                    $(".alert-mengban").delay(300).fadeOut(300);
+                });
+                $(".continue").click(function(){
+                    $(".alert-warning").hide(200);
+                    $(".alert-mengban").delay(200).fadeOut(200);
+                })
+                return false;
+            }
+})
+</script>
+<!--非本域名链接跳转弹窗-->
+
+  
+
+<hr>
+
+<div class="head">
+<div class="head-top">
+<div class="logo">
+<a href="http://www.luhe.gov.cn/luhe/index.html" target="_parent"><img src="/images/logo.png" alt=""></a>
+
+		</div>
+		<div class="searchWrap">
+      <script>
+			 function checkSubmit(){
+			 if(document.getElementById('keywords').value==''||document.getElementById('keywords').value=='请输入您要搜索的关键字')
+				alert('请输入关键字！');
+			 else
+				document.pageform.submit();
+			 }
+        </script>
+         <form class="search" name="pageform" method="get" action="http://search.gd.gov.cn/search/local_msg/660004" id="pageform" target="_blank">
+            <input type="text" value="请输入您要搜索的关键字" onblur="if(this.value==''){this.value='请输入您要搜索的关键字'}" maxlength="50" id="keywords" onFocus="this.value=''" name="keywords" class="search_text fl"><img src="images/searchbtn.png" onClick="checkSubmit();" style="cursor:pointer;">
+         </form>
+		</div>
+		<div id="div1" class="div1">
+    <ul>
+        <li><img src="/luhe/images/ipv.png"></li>
+        <li class="zzzs" style="float:left;cursor: pointer;"><a id="slh" title="长者助手">长者助手</a></li>
+        <li class="wzab" style="float:left;margin-right:20px;"><a id="wza" target="_self" href="javascript:void(0)" title="无障碍">无障碍</a></li>
+    </ul>
+</div>
+<style>    
+	.div1{    
+	  height: 30px;
+    position: absolute;
+    margin-left: 175px;
+    top: 6px;
+    left: 50%;
+	}
+    .div1 li a{color:#0B66AA;}
+    .div1 li.zzzs {
+    background: url(https://www.shanwei.gov.cn/images/zzzsico.png) no-repeat 0px;
+    }
+    .div1 li.wzab {
+    background: url(https://www.shanwei.gov.cn/images/top_ico_02.png) no-repeat 0px;
+    }
+    .div1 li {
+           float: left;
+    padding-left: 35px;
+    color: #0B66AA;
+    font-size: 14px;
+    height: 24px;
+    line-height: 22px;
+    padding-right: 10px;
+    }
+</style>
+<script src="//service.gd.gov.cn/wza/wza.js?app=www.luhe.gov.cn"></script>
+<script src="https://slhsrv.southcn.com/wza/slh.js?app=www.luhe.gov.cn"></script>
+<script>
+    // IE8 兼容配置 
+window.onload = function() { 
+cnillWzaInstance.startInit("https://www.shanwei.gov.cn/js/cnill_polyfill.swf"); 
+}
+document.getElementById("wza").onclick = function() { 
+// 执行实例的init方法 
+cnillWzaInstance.init(); 
+// cnillWzaInstance为全局变量 
+}
+    // 适老化
+    document.getElementById("slh").onclick = function() {
+        // 执行实例的init方法
+        slhInstance.init();  // cnillWzaInstance为全局变量
+    }
+</script>
+		<div class="cl"></div>
+	</div>
+
+	<div class="navWrap">
+		<div class="nav">
+			<li><a href="http://www.luhe.gov.cn/luhe/index.html" target="_parent">首页</a></li><li class="split"></li>
+           
+ 			<li><a href="http://www.luhe.gov.cn/luhe/jjlh/index.html" target="_parent">聚焦陆河</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/zwgk/index.html" target="_parent">政务公开</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.gdzwfw.gov.cn/portal/index?region=441523" target="_parent">政务服务</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/hdjl/index.html" target="_parent">互动交流</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/zjlh/index.html" target="_parent">走进陆河</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/ztzl/index.html" target="_parent">专题专栏</a></li><li class="split"></li>
+  
+ 			<li><a href="http://www.luhe.gov.cn/luhe/bmzb/index.html" target="_parent">部门镇办</a></li>
+  
+
+			</div>
+	</div>
+    <div class="top_cen">
+    	<ul>
+        	<li class="ico1"><a href="http://www.shanwei.gov.cn/" target="_blank"><span></span>市政府网</a></li>
+            <li class="ico2"><span></span>政务微信
+            	<div class="ico2_div"><img src="/images/wx.jpg"></div>
+            </li>
+           <!-- <li class="ico3"><span></span>政务微博
+            	<div class="ico3_div"><img src="/luhe/xhtml/images/wx.jpg"></div>
+            </li>-->
+        </ul>
+        <div class="cl"></div>
+    </div>
+</div>
+</body></html>

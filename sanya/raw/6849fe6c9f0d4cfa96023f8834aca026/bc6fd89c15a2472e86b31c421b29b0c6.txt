@@ -1,0 +1,37 @@
+Title: bc6fd89c15a2472e86b31c421b29b0c6.xls
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/6849fe6c9f0d4cfa96023f8834aca026/files/bc6fd89c15a2472e86b31c421b29b0c6.xls
+
+Published Time: Tue, 11 Jan 2022 08:06:29 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[住宅](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/6849fe6c9f0d4cfa96023f8834aca026/files/bc6fd89c15a2472e86b31c421b29b0c6.xls)  
+[商业](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/6849fe6c9f0d4cfa96023f8834aca026/files/bc6fd89c15a2472e86b31c421b29b0c6.xls)
+
+* * *
+
+# [Sheet 1: _住宅_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/6849fe6c9f0d4cfa96023f8834aca026/files/bc6fd89c15a2472e86b31c421b29b0c6.xls)
+附件1
+海南嘉为实业有限公司商品住宅销售价目表
+
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价（元/㎡)****毛坯总价(元)****装修价(元/㎡)****房屋售价总价（元/套）****销售状态****备注**
+11 D205 14层 2层 1房2厅1卫 76.34 19000 1450460 0 1450460 未售 住宅
+11 E802 14层 8层 1房2厅1卫 66.98 19000 1272620 0 1272620 未售 住宅
+11 E1101 14层 11层 1房2厅1卫 67.06 19000 1274140 0 1274140 未售 住宅
+小计 210.38 3997220 均价19000
+
+* * *
+
+# [Sheet 2: _商业_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/6849fe6c9f0d4cfa96023f8834aca026/files/bc6fd89c15a2472e86b31c421b29b0c6.xls)
+附件2
+海南嘉为实业有限公司商品房销售价目表
+楼盘(项目)尚·海棠 销售企业名称：海南嘉为实业有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价（元/㎡)****毛坯总价(元)****装修价(元/㎡)****房屋售价总价（元/套）****销售状态****备注**
+11 101 13层 1层 1房 153.14 22000 3369080 0 3369080 未售 商业
+小计 153.14 3369080 均价22000

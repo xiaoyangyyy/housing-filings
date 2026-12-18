@@ -1,0 +1,474 @@
+<html>
+
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0,  minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+		<meta name="SiteName" content="英德市人民政府网">
+<meta name="SiteDomain" content="www.yingde.gov.cn">
+<meta name="SiteIDCode" content="4418810020">
+
+<meta name="ColumnName" content="商品价格">
+<meta name="ColumnDescription" content="商品价格">
+<meta name="ColumnKeywords" content="商品价格">
+<meta name="ColumnType" content="商品价格">
+
+
+		<title>商品价格_英德市人民政府网</title>
+		<link href="/global/list.css" type="text/css" rel="stylesheet">
+		<link href="/global/common.css" type="text/css" rel="stylesheet">
+		<script type="text/javascript" src="/global/jquery.js"></script>
+		<!--一个栏目列表js-->
+		<!-- <script src="/global/sidebar.js"></script> -->
+		<!-- <script src="/global/sidemenu.js"></script> -->
+		<!--end一个栏目列表js-->
+		<script type="text/javascript">
+			var codeName = "zwyw";
+  $(document).ready(function(){
+    $(".list-left li").each(function(){
+      if($.trim($(this).text())==$.trim($(".nav_title").text())){
+        $(this).addClass("list-hover");
+      }
+    })
+  })//改变背景色/背景图片;
+		</script>
+	</head>
+
+	<body>
+		<!--背景切换-->
+
+		<link href="/global/ydphone.css" type="text/css" rel="stylesheet">
+
+
+  <link href="/global/top.css" type="text/css" rel="stylesheet"> 
+<!--  <link href="/global/common.css" type="text/css" rel="stylesheet"> -->
+  <link href="/global/ydphone.css" type="text/css" rel="stylesheet"> 
+ 
+  <div class="header"> 
+	  <div class="slx_div">
+		  <ul>
+		  <li><a href="javascript:;" onclick="aria.start()" class="cnwza">网站无障碍</a></li>
+		  <li><a href="javascript:;" onclick="aria.oldFixedStart()" class="cnwza">适老版</a></li>
+		  <li><img src="/global/ipv.png" alt="ipv6"></li>
+		  </ul>
+	  </div>
+	<script defer async type="text/javascript" src="//gov.govwza.cn/dist/aria.js?appid=2f47c632e57d463de7de9e8027bc3469" charset="utf-8" wapForceOldFixed="false" loadData="false" id="ariascripts"></script>
+   <div class="mar"> 
+    <div class="logo">
+     <a href="/" target="_parent"><img src="/global/ydlogo_2025.png"></a>
+    </div> 
+    <div class="search"> 
+     <ul> 
+      <li class="search_div"> 
+       <form action="http://search.gd.gov.cn/search/local_msg/763004" target="_blank" name="searchForm"> 
+        <input name="keywords" id="zi" type="keywords" size="20" onblur="if(this.value==''){this.value='搜索英德信息或服务'}" onfocus="this.value=''" placeholder="搜索英德信息或服务"> 
+        <input type="hidden" name="c" value="index">
+        <input type="hidden" name="a" value="local">
+         <strong><img src="/global/search.png" id="searchButton" onclick="checkForm();"></strong>
+        <div class="clear"></div> 
+       </form></li> 
+      <li class="ico1"><span></span>
+       <div class="ico1_div">
+        <img src="/global/wx-02.png">
+       </div></li> 
+      <li class="ico3"><span></span>
+       <div class="ico3_div">
+        <img src="/global/phone.png">
+       </div></li> 
+     </ul> 
+     <div class="clear"></div> 
+    </div> 
+    <div class="clear"></div> 
+   </div> 
+  </div> 
+  <!--手机版-----------> 
+   <script type="text/javascript">
+	/***手机版头部***/
+$(function(){
+	$('#mainnav').TMStickUp({})
+	
+	$(".icon-xs-mainnav").click(function(){
+		$(".mainnav-xs").slideToggle("fast");
+		$(this).toggleClass("ms");
+		$(".header-xs-search").slideUp("fast");
+	})
+	$(".icon-xs-search").click(function(){
+		$(".header-xs-search").slideToggle("fast");
+		$(".icon-xs-mainnav").removeClass("ms");
+		$(".mainnav-xs").slideUp("fast");
+	})
+	
+});
+
+(function($,undefined){
+	var 
+		def={
+			stuckClass:'isStuck'			
+		}
+		,doc=$(document),anim = false;
+
+	$.fn.TMStickUp=function(opt){
+		opt=$.extend(true,{},def,opt)
+
+		$(this).each(function(){
+			var $this=$(this)
+				,posY//=$this.offset().top+$this.outerHeight()
+				,isStuck=false
+				,clone=$this.clone().appendTo($this.parent()).addClass(opt.stuckClass)
+				,height//=$this.outerHeight()
+				,stuckedHeight=clone.outerHeight()
+				,opened//=$.cookie&&$.cookie('panel1')==='opened'
+				,tmr
+
+			$(window).resize(function(){
+				clearTimeout(tmr)				
+				clone.css({top:isStuck?0:-stuckedHeight,visibility:isStuck?'visible':'hidden'})
+				tmr=setTimeout(function(){
+					posY=$this.offset().top//+$this.outerHeight()				
+					height=$this.outerHeight()
+					stuckedHeight=clone.outerHeight()
+					opened=$.cookie&&$.cookie('panel1')==='opened'
+
+					clone.css({top:isStuck?0:-stuckedHeight})
+				},40)
+			}).resize()
+
+			clone.css({
+				position:'fixed'				
+				,width:'100%'
+			})
+
+			$this
+				.on('rePosition',function(e,d){
+					if(isStuck)
+						clone.animate({marginTop:d},{easing:'linear'})
+					if(d===0)
+						opened=false
+					else
+						opened=true
+				})
+			
+			doc
+				.on('scroll',function(){
+					var scrollTop=doc.scrollTop()
+
+					if(scrollTop>=posY&&!isStuck){						
+						clone
+							.stop()
+							.css({visibility:'visible'})
+							.animate({
+								top:0
+								,marginTop:opened?50:0
+							},{
+
+							})
+							
+						isStuck=true
+					}
+					
+					if(scrollTop<posY+height&&isStuck){
+						clone
+							.stop()
+							.animate({
+								top:-stuckedHeight
+								,marginTop:0
+							},{
+								duration:200
+								,complete:function(){
+									clone.css({visibility:'hidden'})
+								}
+							});
+						
+						isStuck=false;
+
+					}			
+				})				
+				.trigger('scroll')
+		})
+	}
+})(jQuery)
+</script> 
+  <!--[if IE]>
+	<script type="text/javascript" src="/yingde/xhtml/js/html5.min.js"></script>
+<![endif]--> 
+  <script type="text/javascript" src="/global/respond.js"></script> 
+  <script type="text/javascript" src="/global/respond.min.js"></script> 
+ 
+  <!--max-width: 767px--> 
+  <div id="page" class="gridContainer"> 
+   <div class="header-xs"> 
+    <div class="header-xs-main"> 
+     <span class="icon-xs-search"></span> 
+     <div class="header-xs-logo"> 
+      <a href="/" target="_parent"> 
+       <div class="logo_img">
+        <img src="/global/logo_1.png">
+       </div> 
+       <div class="plogo_font">
+        英德市人民政府网
+        <span>www.yingde.gov.cn</span>
+       </div> 
+       <div class="clear"></div> </a> 
+     </div> 
+     <span class="icon-xs-mainnav"></span> 
+    </div> 
+    <nav class="mainnav-xs" style="display: none;"> 
+     <ul> 
+      <li><a href="/" target="_parent">首页</a></li> 
+      <li><a href="http://www.yingde.gov.cn/zwgk/index.html" target="_parent">政务公开</a></li> 
+      <li><a href="http://www.yingde.gov.cn/jdhy/index.html" target="_parent">解读回应</a></li> 
+      <li><a href="http://www.yingde.gov.cn/zwfw/index.html" target="_parent">政务服务</a></li> 
+      <li><a href="http://www.yingde.gov.cn/zmhd/index.html" target="_parent">政民互动</a></li> 
+      <li><a href="http://www.yingde.gov.cn/ydgk/index.html" target="_parent">走进英德</a></li> 
+     </ul> 
+     <div class="clear"></div> 
+    </nav> 
+    <div class="header-xs-search" style="display:none;"> 
+    <form action="http://search.gd.gov.cn/search/local_msg/763004" target="_blank" name="searchForm1" onsubmit="return dosubmit();" onkeypress="if(event.keyCode==13){checkForm1();}"> 
+        <input name="keywords" id="serch" type="keywords" size="20" placeholder="请输入关键词"> 
+        <input type="hidden" name="c" value="index">
+        <input type="hidden" name="a" value="local">
+         <span style="cursor: pointer;" id="searchButton1" onclick="checkForm1();">搜索</span>
+        <div class="clear"></div> 
+       </form>
+    </div> 
+   </div> 
+  </div> 
+    <script>
+function checkForm(){
+var at=$("#zi").val();
+    window.open("http://search.gd.gov.cn/search/local_msg/763004?keywords="+at, '_blank'); 
+}
+ /****手机版****/
+function checkForm1(){
+var au=$("#serch").val();
+
+    window.open("http://search.gd.gov.cn/search/local_msg/763004?keywords="+au, '_blank'); 
+
+}
+</script> 
+  
+
+		<!--手机版----------->
+		
+			<!--end手机版-->
+			<div class="mar">
+				<div class="list-nav">
+            
+	<!--首页导航--->
+	<div class="nav"> 
+	<ul>
+		<li class="hover"><a href="/" target="_parent"><span><img src="/global/ico4.png"></span>首页</a></li>
+		<li>
+			<a href="http://www.yingde.gov.cn/zwgk/index.html" target="_parent"><span><img src="/global/ico5.png"></span>政务公开</a>		</li>
+		<li>
+			<a href="http://www.yingde.gov.cn/jdhy/index.html" target="_parent"><span><img src="/global/ico6.png"></span>解读回应</a>		</li>
+		<li>
+			<a href="http://www.yingde.gov.cn/zwfw/index.html" target="_parent"><span><img src="/global/ico7.png"></span>政务服务</a>		</li>
+		<li>
+			<a href="http://www.yingde.gov.cn/zmhd/index.html" target="_parent"><span><img src="/global/ico8.png"></span>政民互动</a>		</li>
+		<li class="border0">
+			<a href="http://www.yingde.gov.cn/ydgk/index.html" target="_parent"><span><img src="/global/ico9.png"></span>走进英德</a>		</li>
+	</ul>
+	<div class="clear"></div>
+	</div>
+	<!--nav首页导航--->
+
+
+						<!--首页导航-->
+
+				</div>
+				<div class="list-div">
+					<div class="list-title">
+						<div class="nav_title">
+							商品价格
+						</div>
+						<h3 id="sideTitle">商品价格</h3>
+						<div class="list-dqwz">
+							您的当前位置 :
+							<a href="http://www.yingde.gov.cn/">首页</a>&#160;&gt;&#160;<a href="http://www.yingde.gov.cn/zljs/">专栏建设</a>&#160;&gt;&#160;<a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/">重点领域信息公开</a>&#160;&gt;&#160;<a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/">价格和收费</a>&#160;&gt;&#160;<a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/">价费标准</a>&#160;&gt;&#160;<a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/">商品价格</a>
+						</div>
+					</div>
+					<div class="list-main">
+						<div class="list-left">
+							<ul class="sideMenu" id="sidemenu0" style="display: block;">
+
+								<script>
+									 var url = "http://www.yingde.gov.cn/postmeta/i/798.json";
+                    var _cateId = "799";
+                    $.ajax({
+                        type: "get",
+                        url: url,
+                        dataType: "json",
+                        success: function(data) {
+              // $('#sideTitle').append(data.category.name);
+                                var len = data.children.length;
+                            for(var i = 0; i<len; i++){
+                               var tp = data.children[i];
+                      if(tp.id == _cateId) { 
+                          $('#sidemenu0').append('<li id="'+tp.id+'" class="list-hover"> <a href="/' + tp.pub_point + '"  target="_parent" title="'+ tp.name +'">'+ tp.name +'</a> </li> ');
+                      
+                      } else { 
+                        if(tp.jump_url){
+                            $('#sidemenu0').append('<li><a href="' +tp.jump_url + '" title="'+ tp.name+'">'+ tp.name +'</a></li>');
+                        }else{
+                            $('#sidemenu0').append('<li><a href="/' +tp.pub_point + '" title="'+ tp.name+'">'+ tp.name +'</a></li>');
+                        }                      
+                            }    
+                        }
+                        }
+                    });
+                
+								</script>
+
+							</ul>
+							<ul class="sideMenu" id="sidemenu1" style="display:none">
+							</ul>
+
+						</div>
+						<div class="list-right">
+							<ul>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1516467.html" target="_blank">2月17日24时起成品油价格按机制上调</a><span>2022-02-18</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1502615.html" target="_blank">1月17日24时起成品油价格按机制上调</a><span>2022-01-18</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495883.html" target="_blank">2021年12月份英德市价格监测巡视情况价格简报88期</a><span>2022-01-06</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495887.html" target="_blank">2021年第四季度农副产品价格运行情况及后期预测价格简报89期</a><span>2022-01-06</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495363.html" target="_blank">转发广东省发展改革委 广东省司法厅关于调整公证服务收费有关问题的通知</a><span>2022-01-05</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495078.html" target="_blank">12月17日24时起成品油价格按机制下调</a><span>2021-12-20</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495083.html" target="_blank">2021年10月份英德市价格监测巡视情况价格简报86期</a><span>2021-11-01</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495085.html" target="_blank">9月18日24时起成品油价格按机制上调</a><span>2021-09-22</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495084.html" target="_blank">2021年8月份英德市价格监测巡视情况价格简报83期</a><span>2021-09-03</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1402794.html" target="_blank">6月11日24时起成品油价格按机制上调</a><span>2021-06-11</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495086.html" target="_blank">2021年5月份英德市价格监测巡视情况价格简报79期</a><span>2021-06-02</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495089.html" target="_blank">2021年第一季度农副产品价格运行情况及后期预测价格简报77期</a><span>2021-04-06</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1495090.html" target="_blank">2021年1月份英德市价格监测巡视情况价格简报74期</a><span>2021-02-03</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1327819.html" target="_blank">关于奥园英德巧克力王国游玩项目价格备案的复函</a><span>2020-09-28</span>
+									</li>
+																	<li><a href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/content/post_1327812.html" target="_blank">关于英德市南国童话原野庄园生态旅游发展有限公司门票定价备案的复函</a><span>2020-04-28</span>
+									</li>
+															</ul>
+							<div class="fany">
+								<div class="page_num">
+									<div id="page_div">
+																					<a class="first" href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/index.html">
+												第一页
+											</a>
+																					<a class="prev" href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/index_2.html">
+												上一页
+											</a>
+																					<a class="normal" href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/index.html">
+												1
+											</a>
+																					<a class="normal" href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/index_2.html">
+												2
+											</a>
+																					<a class="current" href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/index_3.html">
+												3
+											</a>
+																					<a class="last" href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/index_3.html">
+												最后一页
+											</a>
+																			</div>
+								</div>
+								<style type="text/css">
+									.page_num {
+										width: 891px;
+										height: 41px;
+										margin-left: 10px;
+										text-align: left;
+										padding-top: 35px;
+									}
+
+									.page_num a {
+										color: #666666;
+										border: 1px solid #dfdfdf;
+										padding: 4px 7px 4px 11px;
+										margin: 0 2px;
+									}
+
+									.page_num a.current {
+										color: #fff;
+										background-color: #C50001;
+									}
+								</style>
+							</div>
+						</div>
+						<div class="clear"></div>
+					</div>
+				</div>
+			</div>
+<link href="/global/bottom.css" type="text/css" rel="stylesheet">
+<link href="/global/common.css" type="text/css" rel="stylesheet">
+<div class="fooder mar-t2">
+	<div class="mar">
+		<div class="fooder-left">
+			<div class="dzjg">
+
+				<script type="text/javascript">
+					document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript src='http://dcs.conac.cn/js/20/303/1006/60466609/CA203031006604666090001.js' type='text/javascript'%3E%3C/script%3E"));
+				</script>
+			</div>
+	
+			<div class="clear"></div>
+		</div>
+		<div class="fooder-right">
+					<div class="zfzc">
+				<script id="_jiucuo_" sitecode="4418810020" src="https://zfwzgl.www.gov.cn/exposure/jiucuo.js"></script>
+				
+			</div>
+			主办 : 英德市人民政府&#160;&#160;承办 : 英德市人民政府办公室&#160;&#160;网站标识码 : 4418810020&#160;&#160;<a target="_blank" href="https://beian.miit.gov.cn/">粤ICP备09167971号</a>&#160;&#160;
+
+              <a href="http://www.yingde.gov.cn/ymys/db/lxwm/content/post_210492.html" target="_blank">联系我们</a>&#160;&#160;
+      
+
+			 <a href="http://www.yingde.gov.cn/ymys/db/wzdt/index.html" target="_blank">网站地图</a>&#160;
+			<div style="display:none">
+				<a href="https://www.cnzz.com/stat/website.php?web_id=1275797555" target="_blank" title="站长统计">站长统计</a>
+			</div>
+			<br>
+			<a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44188102000078" target="_blank"><img src="/global/ba.png">公安网备44188102000078号</a>&#160;&#160;&#160;地址：英德市金子山大道一号路新行政中心综合楼
+		</div>
+		<div class="link">
+			<select onchange="javascript:window.open(this.options[this.selectedIndex].value);this.selectedIndex=0" size="1" name="select4"> <option value="">=友情链接=</option> <option value="http://www.gdqy.gov.cn">清远市</option> <option value="http://www.qingcheng.gov.cn">清城区</option> <option value="http://www.qingxin.gov.cn">清新区</option> <option value="http://www.lianzhou.gov.cn">连州市</option> <option value="http://www.fogang.gov.cn">佛冈县</option> <option value="http://www.gdls.gov.cn">连山壮族瑶族自治县</option> <option value="http://www.liannan.gov.cn">连南瑶族自治县</option> <option value="http://www.yangshan.gov.cn">阳山县</option> </select>
+		</div>
+		<div class="clear"></div>
+	</div>
+	<div class="slh-box">
+		<span class="slh-wza">
+			<img src="/global/slh_wza.png">
+		</span>
+	</div>
+</div>
+<!--end底部------------>
+<!-- 背景切换 -->
+  <script type="text/javascript" src="/global/jquery.backstretch.js"></script> 
+
+  <script>
+$(function(){
+  $.backstretch(["/global/body_bg.jpg"]); //背景
+  $("body").backstretch(["/global/body_bg.jpg"],{duration:30000}); //背景
+});
+</script> 
+
+<div class="backstretch" style="left: 0px; top: 0px; overflow: hidden; margin: 0px; padding: 0px; height: 150px; width: 1349px; z-index: -999999; position: fixed;">
+   <img src="/global/body_bg.jpg" style="position: absolute; margin: 0px; padding: 0px; border: none; width: 1519px; height: 751.589px; max-height: none; max-width: none; z-index: -999999; left: 0px; top: -166.794px;" class="deleteable">
+  <img src="/global/body_bg.jpg" class="deleteable" style="position: absolute; display: none; margin: 0px; padding: 0px; border: none; width: auto; height: auto; max-height: none; max-width: none; z-index: -999999;">
+  <img src="/global/body_bg.jpg" style="position: absolute; display: none; margin: 0px; padding: 0px; border: none; width: auto; height: 150px; max-height: none; max-width: none; z-index: -999999; top: 0px;">
+</div>
+  
+<script>(function(u){if((u.indexOf("iP")>-1||u.indexOf("Android")>-1)&&document.location.href!="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/mindex_3.html"){document.location.href="http://www.yingde.gov.cn/zljs/zdlyxxgk/jghsf/jfbz/spjg/mindex_3.html"}})(window.navigator.userAgent);</script>
+
+	</body>
+
+	</html>

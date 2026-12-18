@@ -1,0 +1,10 @@
+{
+  "city": "南京",
+  "catalog_lines": 2310,
+  "workers": 8,
+  "phase": "done",
+  "saved": 0,
+  "failed": 11,
+  "pending": 11,
+  "skipped": 40557
+}

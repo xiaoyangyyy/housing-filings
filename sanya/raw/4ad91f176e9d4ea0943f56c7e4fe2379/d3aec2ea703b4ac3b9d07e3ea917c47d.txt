@@ -1,0 +1,41 @@
+Title: d3aec2ea703b4ac3b9d07e3ea917c47d.xls
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/4ad91f176e9d4ea0943f56c7e4fe2379/files/d3aec2ea703b4ac3b9d07e3ea917c47d.xls
+
+Published Time: Wed, 08 Apr 2026 01:09:53 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[Sheet1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/4ad91f176e9d4ea0943f56c7e4fe2379/files/d3aec2ea703b4ac3b9d07e3ea917c47d.xls)  
+[Sheet2](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/4ad91f176e9d4ea0943f56c7e4fe2379/files/d3aec2ea703b4ac3b9d07e3ea917c47d.xls)
+
+* * *
+
+# [Sheet 1: _Sheet1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/4ad91f176e9d4ea0943f56c7e4fe2379/files/d3aec2ea703b4ac3b9d07e3ea917c47d.xls)
+附件1
+**三亚允达置业有限公司商品房销售价目表**
+楼盘（项目）名称：三亚国际传媒中心项目一期 销售企业名称：三亚允达置业有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价  
+（元/㎡）****毛坯总价（元）****装修价  
+（元/㎡）****房屋销售总价（元/套）****销售状态****备注**********
+4号楼 1203 14 12 开间 67.46 28000 1888880-1888880 未售-
+4号楼 1206 14 12 开间 67.46 28000 1888880-1888880 未售-
+合计 134.92 28000 3777760 0 3777760
+
+* * *
+
+# [Sheet 2: _Sheet2_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202111/4ad91f176e9d4ea0943f56c7e4fe2379/files/d3aec2ea703b4ac3b9d07e3ea917c47d.xls)
+附件1
+**三亚允达置业有限公司商品房销售价目表**
+楼盘（项目）名称：三亚国际传媒中心项目一期 销售企业名称：三亚允达置业有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价  
+（元/㎡）****毛坯总价（元）****装修价  
+（元/㎡）****房屋销售总价（元/套）****销售状态****备注**
+4号楼 1203 14 12 开间 67.46 28000 1888880-1888880 未售-
+4号楼 1206 14 12 开间 67.46 28000 1888880-1888880 未售-
+小计 134.92 28000 3777760 0 3777760 均价28000

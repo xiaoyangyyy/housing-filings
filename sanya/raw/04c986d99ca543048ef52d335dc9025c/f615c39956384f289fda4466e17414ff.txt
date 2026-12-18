@@ -1,0 +1,34 @@
+Title: f615c39956384f289fda4466e17414ff.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202205/04c986d99ca543048ef52d335dc9025c/files/f615c39956384f289fda4466e17414ff.xlsx
+
+Published Time: Tue, 24 May 2022 02:04:59 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202205/04c986d99ca543048ef52d335dc9025c/files/f615c39956384f289fda4466e17414ff.xlsx)  
+[Sheet1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202205/04c986d99ca543048ef52d335dc9025c/files/f615c39956384f289fda4466e17414ff.xlsx)
+
+* * *
+
+# [Sheet 1: _1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202205/04c986d99ca543048ef52d335dc9025c/files/f615c39956384f289fda4466e17414ff.xlsx)
+**三亚美海龙房地产开发有限公司商品住房销售价目表**
+楼盘（项目）名称：“龙棠大观”项目二期区 销售企业名称：三亚美海龙房地产开发有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价（元/㎡）****毛坯总价（元/套）****装修价（元/㎡）****房屋销售总价（元/套）****销售状态****备注**
+2 902 9 9 复式 337.50//37200 12555000 未售
+337.50 12555000
+
+* * *
+
+# [Sheet 2: _Sheet1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202205/04c986d99ca543048ef52d335dc9025c/files/f615c39956384f289fda4466e17414ff.xlsx)
+附件2
+三亚美海龙房地产开发有限公司商品住房销售价目表
+楼盘（项目）名称：“龙棠大观”项目二期区 销售企业名称：三亚美海龙房地产开发有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价（元/㎡）****毛坯总价（元/套）****装修价（元/㎡）****房屋销售总价（元/套）****销售状态****备注**
+2 902 9 9 复式 337.50//37200 12555000 未售
+小计 337.50 12555000 均价37200

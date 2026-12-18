@@ -1,0 +1,36 @@
+Title: 3ad996b5ac0849d7b59f68388a57a786.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202012/4630dafc3d644d04b51c75556e7830d3/files/3ad996b5ac0849d7b59f68388a57a786.xlsx
+
+Published Time: Wed, 20 Apr 2022 02:26:22 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[Sheet1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202012/4630dafc3d644d04b51c75556e7830d3/files/3ad996b5ac0849d7b59f68388a57a786.xlsx)  
+[Sheet2](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202012/4630dafc3d644d04b51c75556e7830d3/files/3ad996b5ac0849d7b59f68388a57a786.xlsx)
+
+* * *
+
+# [Sheet 1: _Sheet1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202012/4630dafc3d644d04b51c75556e7830d3/files/3ad996b5ac0849d7b59f68388a57a786.xlsx)
+附件2
+**三亚皇圃大酒店有限公司商品房销售价目表**
+楼盘（项目）名称： 三亚理文索菲特酒店 销售企业：三亚皇圃大酒店有限公司
+楼号 房号 房屋总层 房屋楼层 户型 毛坯价（元/米2）毛坯总价（元）装修价（元/米2）按套销售 房屋销售（元/套）按套销售 销售状态 备 注
+
+SF3 32 3层 3层 F 357.00 0 0 81485 29090000 未售
+合计 357.00 0 0 29090000 均价：81485元
+
+* * *
+
+# [Sheet 2: _Sheet2_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202012/4630dafc3d644d04b51c75556e7830d3/files/3ad996b5ac0849d7b59f68388a57a786.xlsx)
+附件2
+**三亚皇圃大酒店有限公司商品房销售价目表**
+楼盘（项目）名称： 三亚理文索菲特酒店 销售企业：三亚皇圃大酒店有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价（元/㎡）****毛坯总价（元）****装修价（元/㎡）****房屋销售总价（元/套）****销售状态****备 注**
+SF3 32 3层 3层 F 300.97 0 0 81485 29090000 未售
+小计 17807.16 0 0 29090000 备案价：81485元

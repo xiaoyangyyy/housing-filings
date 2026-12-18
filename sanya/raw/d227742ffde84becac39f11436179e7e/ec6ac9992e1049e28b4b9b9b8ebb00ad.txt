@@ -1,0 +1,17 @@
+Title: ec6ac9992e1049e28b4b9b9b8ebb00ad.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202403/d227742ffde84becac39f11436179e7e/files/ec6ac9992e1049e28b4b9b9b8ebb00ad.xlsx
+
+Published Time: Mon, 04 Mar 2024 07:33:48 GMT
+
+Number of Pages: 1
+
+Markdown Content:
+附件2
+海南嘉鹏置业有限公司商品住宅销售价目表
+楼盘（项目）名称： 25度阳光 销售企业名称： 海南嘉鹏置业有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价  
+（元/㎡）****毛坯总价（元）****装修价  
+（元/㎡）****房屋销售总价（元/套）****销售状态****备注**
+C#12A01 30 13 三室一厅一卫 96.36 33000 3,179,880 未售
+小计 96.36 3,179,880

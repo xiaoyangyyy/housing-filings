@@ -1,0 +1,43 @@
+Title: 6bbdf3737c2e4c8cbbc2d4db522c57e5.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202006/23d8283778e0466a80282982c8c9ae72/files/6bbdf3737c2e4c8cbbc2d4db522c57e5.xlsx
+
+Published Time: Wed, 05 Aug 2020 17:08:36 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[公司商品住宅销售价目表20516](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202006/23d8283778e0466a80282982c8c9ae72/files/6bbdf3737c2e4c8cbbc2d4db522c57e5.xlsx)  
+[Sheet1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202006/23d8283778e0466a80282982c8c9ae72/files/6bbdf3737c2e4c8cbbc2d4db522c57e5.xlsx)
+
+* * *
+
+# [Sheet 1: _公司商品住宅销售价目表20516_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202006/23d8283778e0466a80282982c8c9ae72/files/6bbdf3737c2e4c8cbbc2d4db522c57e5.xlsx)
+附件2
+三亚福泉房地产开发有限公司
+商品住宅销售价目表
+楼盘名称：福泉花园 销售企业名称：三亚福泉房地产开发有限公司
+楼 房 房 房 户型 建筑 毛坯价 毛坯 装修价（元/米2）房屋 销 备 注
+屋 屋 面积（元/米2）总价 销售 售
+号 号 总 楼（米2）（元）总价 状
+层 层（元/套）态
+1 8C 11 8 三室二厅 144.64 15000 2169600 未售
+
+1 7A1 11 7 四室二厅 233.1 15000 3496500 未售
+1 7A2 11 7 四室二厅 226.04 15000 3390600 未售
+
+* * *
+
+# [Sheet 2: _Sheet1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202006/23d8283778e0466a80282982c8c9ae72/files/6bbdf3737c2e4c8cbbc2d4db522c57e5.xlsx)
+附件2
+三亚福泉房地产开发有限公司商品住宅销售价目表
+楼盘名称：福泉花园 销售企业名称：三亚福泉房地产开发有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价（元/㎡）****毛坯总价（元）****装修价（元/㎡）****房屋销售总价（/套）****销售状态****备注**
+1 8C 11 8 三室二厅 144.64 15000 2169600 未售
+1 7A1 11 7 四室二厅 233.1 15000 3496500 未售
+1 7A2 11 7 四室二厅 226.04 15000 3390600 未售
+小计 603.78 9056700 均价15000

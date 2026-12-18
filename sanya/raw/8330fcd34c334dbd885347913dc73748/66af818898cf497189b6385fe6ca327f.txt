@@ -1,0 +1,38 @@
+Title: 66af818898cf497189b6385fe6ca327f.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202102/8330fcd34c334dbd885347913dc73748/files/66af818898cf497189b6385fe6ca327f.xlsx
+
+Published Time: Tue, 02 Mar 2021 07:56:28 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202102/8330fcd34c334dbd885347913dc73748/files/66af818898cf497189b6385fe6ca327f.xlsx)  
+[Sheet1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202102/8330fcd34c334dbd885347913dc73748/files/66af818898cf497189b6385fe6ca327f.xlsx)
+
+* * *
+
+# [Sheet 1: _1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202102/8330fcd34c334dbd885347913dc73748/files/66af818898cf497189b6385fe6ca327f.xlsx)
+附件2
+海南鸿洲置业集团股份有限公司商品住宅销售价目表
+楼盘（项目）名称：水居巷二期B-3地块 销售企业名称：海南鸿洲置业集团股份有限公司
+楼号 房号 房屋总层 房屋楼层 户型 建筑面积（米2）毛坯价 （元/米2）毛坯总价  
+（元）装修价  
+（元/米2）房屋销售总价 （元/套）销售状态 备注
+6A 2902 31 29 3房2厅2卫 225.16 32000 7205120 0 7205120 未售
+
+* * *
+
+# [Sheet 2: _Sheet1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202102/8330fcd34c334dbd885347913dc73748/files/66af818898cf497189b6385fe6ca327f.xlsx)
+附件2
+海南鸿洲置业集团股份有限公司商品住宅销售价目表
+楼盘（项目）名称：水居巷二期B-3地块 销售企业名称：海南鸿洲置业集团股份有限公司
+楼号 房号 房屋总层 房屋楼层 户型 建筑面积（米2）毛坯价 （元/米2）毛坯总价  
+（元）装修价  
+（元/米2）房屋销售总价 （元/套）销售状态 备注
+6A 2902 31 29 3房2厅2卫 225.16 32000 7205120 0 7205120 未售
+小计 225.16 7205120 备案价32000

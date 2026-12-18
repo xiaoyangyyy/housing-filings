@@ -1,0 +1,381 @@
+Title: 3b6ecb844a6c4185ba551d8a37b0498b.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/3b6ecb844a6c4185ba551d8a37b0498b.xlsx
+
+Published Time: Wed, 20 Apr 2022 02:00:33 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[住宅](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/3b6ecb844a6c4185ba551d8a37b0498b.xlsx)  
+[商业](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/3b6ecb844a6c4185ba551d8a37b0498b.xlsx)
+
+* * *
+
+# [Sheet 1: _住宅_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/3b6ecb844a6c4185ba551d8a37b0498b.xlsx)
+海南盛秦农业开发有限公司商品住宅销售价目表
+楼盘（项目）名称：三亚景园城 销售企业名称：海南盛秦农业开发有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（米²）****毛坯价 （元/米²）****毛坯总价（元/米²）****装修价 （元/米²）****房屋销售总价（元/套）****销售状态****备注**
+B栋一单元 2101 21 21 两房两厅一卫 71.61//37360 2675350 未售
+B栋一单元 2001 21 20 两房两厅一卫 71.61//37030 2651718 未售
+B栋一单元 1901 21 19 两房两厅一卫 71.61//36740 2630951 未售
+B栋一单元 1801 21 18 两房两厅一卫 71.61//36520 2615197 未售
+B栋一单元 1701 21 17 两房两厅一卫 71.61//36300 2599443 未售
+B栋一单元 1601 21 16 两房两厅一卫 71.61//36130 2587269 未售
+B栋一单元 1501 21 15 两房两厅一卫 71.61//35950 2574380 未售
+B栋一单元 1401 21 14 两房两厅一卫 71.61//35770 2561490 未售
+B栋一单元 1301 21 13 两房两厅一卫 71.61//35590 2548600 未售
+B栋一单元 1201 21 12 两房两厅一卫 71.61//35420 2536426 未售
+B栋一单元 1101 21 11 两房两厅一卫 71.61//35240 2523536 未售
+B栋一单元 1001 21 10 两房两厅一卫 71.61//35100 2513511 未售
+B栋一单元 901 21 9 两房两厅一卫 71.61//34960 2503486 未售
+B栋一单元 801 21 8 两房两厅一卫 71.61//34820 2493460 未售
+B栋一单元 701 21 7 两房两厅一卫 71.61//34690 2484151 未售
+B栋一单元 601 21 6 两房两厅一卫 71.61//34550 2474126 未售
+B栋一单元 501 21 5 两房两厅一卫 71.61//34450 2466965 未售
+B栋一单元 401 21 4 两房两厅一卫 71.61//34350 2459804 未售
+B栋一单元 2102 21 21 一房一厅一卫 60.32//37280 2248730 未售
+B栋一单元 2002 21 20 一房一厅一卫 60.32//36950 2228824 未售
+B栋一单元 1902 21 19 一房一厅一卫 60.32//36650 2210728 未售
+B栋一单元 1802 21 18 一房一厅一卫 60.32//36430 2197458 未售
+B栋一单元 1702 21 17 一房一厅一卫 60.32//36220 2184790 未售
+B栋一单元 1602 21 16 一房一厅一卫 60.32//36040 2173933 未售
+B栋一单元 1502 21 15 一房一厅一卫 60.32//35860 2163075 未售
+B栋一单元 1402 21 14 一房一厅一卫 60.32//35680 2152218 未售
+B栋一单元 1302 21 13 一房一厅一卫 60.32//35510 2141963 未售
+B栋一单元 1202 21 12 一房一厅一卫 60.32//35330 2131106 未售
+B栋一单元 1102 21 11 一房一厅一卫 60.32//35150 2120248 未售
+B栋一单元 1002 21 10 一房一厅一卫 60.32//35010 2111803 未售
+B栋一单元 902 21 9 一房一厅一卫 60.32//34880 2103962 未售
+B栋一单元 802 21 8 一房一厅一卫 60.32//34740 2095517 未售
+B栋一单元 702 21 7 一房一厅一卫 60.32//34600 2087072 未售
+B栋一单元 602 21 6 一房一厅一卫 60.32//34460 2078627 未售
+B栋一单元 502 21 5 一房一厅一卫 60.32//34360 2072595 未售
+B栋一单元 402 21 4 一房一厅一卫 60.32//34260 2066563 未售
+B栋一单元 2103 21 21 一房一厅一卫 60.32//36920 2227014 未售
+B栋一单元 2003 21 20 一房一厅一卫 60.32//36590 2207109 未售
+B栋一单元 1903 21 19 一房一厅一卫 60.32//36300 2189616 未售
+B栋一单元 1803 21 18 一房一厅一卫 60.32//36080 2176346 未售
+B栋一单元 1703 21 17 一房一厅一卫 60.32//35860 2163075 未售
+B栋一单元 1603 21 16 一房一厅一卫 60.32//35690 2152821 未售
+B栋一单元 1503 21 15 一房一厅一卫 60.32//35510 2141963 未售
+B栋一单元 1403 21 14 一房一厅一卫 60.32//35330 2131106 未售
+B栋一单元 1303 21 13 一房一厅一卫 60.32//35150 2120248 未售
+B栋一单元 1203 21 12 一房一厅一卫 60.32//34980 2109994 未售
+B栋一单元 1103 21 11 一房一厅一卫 60.32//34800 2099136 未售
+B栋一单元 1003 21 10 一房一厅一卫 60.32//34660 2090691 未售
+B栋一单元 903 21 9 一房一厅一卫 60.32//34520 2082246 未售
+B栋一单元 803 21 8 一房一厅一卫 60.32//34380 2073802 未售
+B栋一单元 703 21 7 一房一厅一卫 60.32//34250 2065960 未售
+B栋一单元 603 21 6 一房一厅一卫 60.32//34110 2057515 未售
+B栋一单元 503 21 5 一房一厅一卫 60.32//34010 2051483 未售
+B栋一单元 403 21 4 一房一厅一卫 60.32//33910 2045451 未售
+B栋一单元 2104 21 21 两房两厅一卫 73.72//37130 2737224 未售
+B栋一单元 2004 21 20 两房两厅一卫 73.72//36800 2712896 未售
+B栋一单元 1904 21 19 两房两厅一卫 73.72//36510 2691517 未售
+B栋一单元 1804 21 18 两房两厅一卫 73.72//36290 2675299 未售
+B栋一单元 1704 21 17 两房两厅一卫 73.72//36070 2659080 未售
+B栋一单元 1604 21 16 两房两厅一卫 73.72//35900 2646548 未售
+B栋一单元 1504 21 15 两房两厅一卫 73.72//35720 2633278 未售
+B栋一单元 1404 21 14 两房两厅一卫 73.72//35540 2620009 未售
+B栋一单元 1304 21 13 两房两厅一卫 73.72//35360 2606739 未售
+B栋一单元 1204 21 12 两房两厅一卫 73.72//35180 2593470 未售
+B栋一单元 1104 21 11 两房两厅一卫 73.72//35010 2580937 未售
+B栋一单元 1004 21 10 两房两厅一卫 73.72//34870 2570616 未售
+B栋一单元 904 21 9 两房两厅一卫 73.72//34730 2560296 未售
+B栋一单元 804 21 8 两房两厅一卫 73.72//34590 2549975 未售
+B栋一单元 704 21 7 两房两厅一卫 73.72//34450 2539654 未售
+B栋一单元 604 21 6 两房两厅一卫 73.72//34320 2530070 未售
+B栋一单元 504 21 5 两房两厅一卫 73.72//34220 2522698 未售
+B栋一单元 404 21 4 两房两厅一卫 73.72//34120 2515326 未售
+B栋一单元 2105 21 21 两房两厅一卫 73.72//37160 2739435 未售
+B栋一单元 2005 21 20 两房两厅一卫 73.72//36830 2715108 未售
+B栋一单元 1905 21 19 两房两厅一卫 73.72//36530 2692992 未售
+B栋一单元 1805 21 18 两房两厅一卫 73.72//36320 2677510 未售
+B栋一单元 1705 21 17 两房两厅一卫 73.72//36100 2661292 未售
+B栋一单元 1605 21 16 两房两厅一卫 73.72//35920 2648022 未售
+B栋一单元 1505 21 15 两房两厅一卫 73.72//35750 2635490 未售
+B栋一单元 1405 21 14 两房两厅一卫 73.72//35570 2622220 未售
+B栋一单元 1305 21 13 两房两厅一卫 73.72//35390 2608951 未售
+B栋一单元 1205 21 12 两房两厅一卫 73.72//35210 2595681 未售
+B栋一单元 1105 21 11 两房两厅一卫 73.72//35040 2583149 未售
+B栋一单元 1005 21 10 两房两厅一卫 73.72//34900 2572828 未售
+B栋一单元 905 21 9 两房两厅一卫 73.72//34760 2562507 未售
+B栋一单元 805 21 8 两房两厅一卫 73.72//34620 2552186 未售
+B栋一单元 705 21 7 两房两厅一卫 73.72//34480 2541866 未售
+B栋一单元 605 21 6 两房两厅一卫 73.72//34340 2531545 未售
+B栋一单元 505 21 5 两房两厅一卫 73.72//34250 2524910 未售
+B栋一单元 405 21 4 两房两厅一卫 73.72//34150 2517538 未售
+B栋一单元 2106 21 21 一房一厅一卫 60.34//37160 2242234 未售
+B栋一单元 2006 21 20 一房一厅一卫 60.34//36830 2222322 未售
+B栋一单元 1906 21 19 一房一厅一卫 60.34//36540 2204824 未售
+B栋一单元 1806 21 18 一房一厅一卫 60.34//36320 2191549 未售
+B栋一单元 1706 21 17 一房一厅一卫 60.34//36100 2178274 未售
+B栋一单元 1606 21 16 一房一厅一卫 60.34//35930 2168016 未售
+B栋一单元 1506 21 15 一房一厅一卫 60.34//35750 2157155 未售
+B栋一单元 1406 21 14 一房一厅一卫 60.34//35570 2146294 未售
+B栋一单元 1306 21 13 一房一厅一卫 60.34//35390 2135433 未售
+B栋一单元 1206 21 12 一房一厅一卫 60.34//35220 2125175 未售
+B栋一单元 1106 21 11 一房一厅一卫 60.34//35040 2114314 未售
+B栋一单元 1006 21 10 一房一厅一卫 60.34//34900 2105866 未售
+B栋一单元 906 21 9 一房一厅一卫 60.34//34760 2097418 未售
+B栋一单元 806 21 8 一房一厅一卫 60.34//34620 2088971 未售
+B栋一单元 706 21 7 一房一厅一卫 60.34//34490 2081127 未售
+B栋一单元 606 21 6 一房一厅一卫 60.34//34350 2072679 未售
+B栋一单元 506 21 5 一房一厅一卫 60.34//34250 2066645 未售
+B栋一单元 406 21 4 一房一厅一卫 60.34//34150 2060611 未售
+B栋一单元 2107 21 21 两房一厅一卫 68.64//37280 2558899 未售
+B栋一单元 2007 21 20 两房一厅一卫 68.64//36950 2536248 未售
+B栋一单元 1907 21 19 两房一厅一卫 68.64//36650 2515656 未售
+B栋一单元 1807 21 18 两房一厅一卫 68.64//36430 2500555 未售
+B栋一单元 1707 21 17 两房一厅一卫 68.64//36220 2486141 未售
+B栋一单元 1607 21 16 两房一厅一卫 68.64//36040 2473786 未售
+B栋一单元 1507 21 15 两房一厅一卫 68.64//35860 2461430 未售
+B栋一单元 1407 21 14 两房一厅一卫 68.64//35680 2449075 未售
+B栋一单元 1307 21 13 两房一厅一卫 68.64//35510 2437406 未售
+B栋一单元 1207 21 12 两房一厅一卫 68.64//35330 2425051 未售
+B栋一单元 1107 21 11 两房一厅一卫 68.64//35150 2412696 未售
+B栋一单元 1007 21 10 两房一厅一卫 68.64//35010 2403086 未售
+B栋一单元 907 21 9 两房一厅一卫 68.64//34880 2394163 未售
+B栋一单元 807 21 8 两房一厅一卫 68.64//34740 2384554 未售
+B栋一单元 707 21 7 两房一厅一卫 68.64//34600 2374944 未售
+B栋一单元 607 21 6 两房一厅一卫 68.64//34460 2365334 未售
+B栋一单元 507 21 5 两房一厅一卫 68.64//34360 2358470 未售
+B栋一单元 407 21 4 两房一厅一卫 68.64//34260 2351606 未售
+B栋一单元 2108 21 21 两房一厅一卫 67.50//37160 2508300 未售
+B栋一单元 2008 21 20 两房一厅一卫 67.50//36830 2486025 未售
+B栋一单元 1908 21 19 两房一厅一卫 67.50//36530 2465775 未售
+B栋一单元 1808 21 18 两房一厅一卫 67.50//36320 2451600 未售
+B栋一单元 1708 21 17 两房一厅一卫 67.50//36100 2436750 未售
+B栋一单元 1608 21 16 两房一厅一卫 67.50//35920 2424600 未售
+B栋一单元 1508 21 15 两房一厅一卫 67.50//35750 2413125 未售
+B栋一单元 1408 21 14 两房一厅一卫 67.50//35570 2400975 未售
+B栋一单元 1308 21 13 两房一厅一卫 67.50//35390 2388825 未售
+B栋一单元 1208 21 12 两房一厅一卫 67.50//35210 2376675 未售
+B栋一单元 1108 21 11 两房一厅一卫 67.50//35040 2365200 未售
+B栋一单元 1008 21 10 两房一厅一卫 67.50//34900 2355750 未售
+B栋一单元 908 21 9 两房一厅一卫 67.50//34760 2346300 未售
+B栋一单元 808 21 8 两房一厅一卫 67.50//34620 2336850 未售
+B栋一单元 708 21 7 两房一厅一卫 67.50//34480 2327400 未售
+B栋一单元 608 21 6 两房一厅一卫 67.50//34340 2317950 未售
+B栋一单元 508 21 5 两房一厅一卫 67.50//34250 2311875 未售
+B栋一单元 408 21 4 两房一厅一卫 67.50//34150 2305125 未售
+B栋一单元 2109 21 21 一房一厅一卫 60.35//37140 2241399 未售
+B栋一单元 2009 21 20 一房一厅一卫 60.35//36800 2220880 未售
+B栋一单元 1909 21 19 一房一厅一卫 60.35//36510 2203379 未售
+B栋一单元 1809 21 18 一房一厅一卫 60.35//36290 2190102 未售
+B栋一单元 1709 21 17 一房一厅一卫 60.35//36080 2177428 未售
+B栋一单元 1609 21 16 一房一厅一卫 60.35//35900 2166565 未售
+B栋一单元 1509 21 15 一房一厅一卫 60.35//35720 2155702 未售
+B栋一单元 1409 21 14 一房一厅一卫 60.35//35540 2144839 未售
+B栋一单元 1309 21 13 一房一厅一卫 60.35//35370 2134580 未售
+B栋一单元 1209 21 12 一房一厅一卫 60.35//35190 2123717 未售
+B栋一单元 1109 21 11 一房一厅一卫 60.35//35010 2112854 未售
+B栋一单元 1009 21 10 一房一厅一卫 60.35//34870 2104405 未售
+B栋一单元 909 21 9 一房一厅一卫 60.35//34730 2095956 未售
+B栋一单元 809 21 8 一房一厅一卫 60.35//34600 2088110 未售
+B栋一单元 709 21 7 一房一厅一卫 60.35//34460 2079661 未售
+B栋一单元 609 21 6 一房一厅一卫 60.35//34320 2071212 未售
+B栋一单元 509 21 5 一房一厅一卫 60.35//34220 2065177 未售
+B栋一单元 409 21 4 一房一厅一卫 60.35//34120 2059142 未售
+B栋二单元 2101 21 21 两房两厅一卫 71.61//37680 2698265 未售
+B栋二单元 2001 21 20 两房两厅一卫 71.61//37350 2674634 未售
+B栋二单元 1901 21 19 两房两厅一卫 71.61//37050 2653151 未售
+B栋二单元 1801 21 18 两房两厅一卫 71.61//36840 2638112 未售
+B栋二单元 1701 21 17 两房两厅一卫 71.61//36620 2622358 未售
+B栋二单元 1601 21 16 两房两厅一卫 71.61//36440 2609468 未售
+B栋二单元 1501 21 15 两房两厅一卫 71.61//36260 2596579 未售
+B栋二单元 1401 21 14 两房两厅一卫 71.61//36090 2584405 未售
+B栋二单元 1301 21 13 两房两厅一卫 71.61//35910 2571515 未售
+B栋二单元 1201 21 12 两房两厅一卫 71.61//35730 2558625 未售
+B栋二单元 1101 21 11 两房两厅一卫 71.61//35550 2545736 未售
+B栋二单元 1001 21 10 两房两厅一卫 71.61//35420 2536426 未售
+B栋二单元 901 21 9 两房两厅一卫 71.61//35280 2526401 未售
+B栋二单元 801 21 8 两房两厅一卫 71.61//35140 2516375 未售
+B栋二单元 701 21 7 两房两厅一卫 71.61//35000 2506350 未售
+B栋二单元 601 21 6 两房两厅一卫 71.61//34860 2496325 未售
+B栋二单元 501 21 5 两房两厅一卫 71.61//34760 2489164 未售
+B栋二单元 401 21 4 两房两厅一卫 71.61//34660 2482003 未售
+B栋二单元 2102 21 21 一房一厅一卫 60.32//37580 2266826 未售
+B栋二单元 2002 21 20 一房一厅一卫 60.32//37250 2246920 未售
+B栋二单元 1902 21 19 一房一厅一卫 60.32//36950 2228824 未售
+B栋二单元 1802 21 18 一房一厅一卫 60.32//36740 2216157 未售
+B栋二单元 1702 21 17 一房一厅一卫 60.32//36520 2202886 未售
+B栋二单元 1602 21 16 一房一厅一卫 60.32//36340 2192029 未售
+B栋二单元 1502 21 15 一房一厅一卫 60.32//36160 2181171 未售
+B栋二单元 1402 21 14 一房一厅一卫 60.32//35990 2170917 未售
+B栋二单元 1302 21 13 一房一厅一卫 60.32//35810 2160059 未售
+B栋二单元 1202 21 12 一房一厅一卫 60.32//35630 2149202 未售
+B栋二单元 1102 21 11 一房一厅一卫 60.32//35450 2138344 未售
+B栋二单元 1002 21 10 一房一厅一卫 60.32//35310 2129899 未售
+B栋二单元 902 21 9 一房一厅一卫 60.32//35180 2122058 未售
+B栋二单元 802 21 8 一房一厅一卫 60.32//35040 2113613 未售
+B栋二单元 702 21 7 一房一厅一卫 60.32//34900 2105168 未售
+B栋二单元 602 21 6 一房一厅一卫 60.32//34760 2096723 未售
+B栋二单元 502 21 5 一房一厅一卫 60.32//34660 2090691 未售
+B栋二单元 402 21 4 一房一厅一卫 60.32//34560 2084659 未售
+B栋二单元 2103 21 21 一房一厅一卫 60.34//37510 2263353 未售
+B栋二单元 2003 21 20 一房一厅一卫 60.34//37170 2242838 未售
+B栋二单元 1903 21 19 一房一厅一卫 60.34//36880 2225339 未售
+B栋二单元 1803 21 18 一房一厅一卫 60.34//36660 2212064 未售
+B栋二单元 1703 21 17 一房一厅一卫 60.34//36450 2199393 未售
+B栋二单元 1603 21 16 一房一厅一卫 60.34//36270 2188532 未售
+B栋二单元 1503 21 15 一房一厅一卫 60.34//36090 2177671 未售
+B栋二单元 1403 21 14 一房一厅一卫 60.34//35910 2166809 未售
+B栋二单元 1303 21 13 一房一厅一卫 60.34//35740 2156552 未售
+B栋二单元 1203 21 12 一房一厅一卫 60.34//35560 2145690 未售
+B栋二单元 1103 21 11 一房一厅一卫 60.34//35380 2134829 未售
+B栋二单元 1003 21 10 一房一厅一卫 60.34//35240 2126382 未售
+B栋二单元 903 21 9 一房一厅一卫 60.34//35110 2118537 未售
+B栋二单元 803 21 8 一房一厅一卫 60.34//34970 2110090 未售
+B栋二单元 703 21 7 一房一厅一卫 60.34//34830 2101642 未售
+B栋二单元 603 21 6 一房一厅一卫 60.34//34690 2093195 未售
+B栋二单元 503 21 5 一房一厅一卫 60.34//34590 2087161 未售
+B栋二单元 403 21 4 一房一厅一卫 60.34//34490 2081127 未售
+B栋二单元 2104 21 21 两房两厅一卫 73.72//37420 2758602 未售
+B栋二单元 2004 21 20 两房两厅一卫 73.72//37090 2734275 未售
+B栋二单元 1904 21 19 两房两厅一卫 73.72//36790 2712159 未售
+B栋二单元 1804 21 18 两房两厅一卫 73.72//36580 2696678 未售
+B栋二单元 1704 21 17 两房两厅一卫 73.72//36360 2680459 未售
+B栋二单元 1604 21 16 两房两厅一卫 73.72//36180 2667190 未售
+B栋二单元 1504 21 15 两房两厅一卫 73.72//36010 2654657 未售
+B栋二单元 1404 21 14 两房两厅一卫 73.72//35830 2641388 未售
+B栋二单元 1304 21 13 两房两厅一卫 73.72//35650 2628118 未售
+B栋二单元 1204 21 12 两房两厅一卫 73.72//35470 2614848 未售
+B栋二单元 1104 21 11 两房两厅一卫 73.72//35300 2602316 未售
+B栋二单元 1004 21 10 两房两厅一卫 73.72//35160 2591995 未售
+B栋二单元 904 21 9 两房两厅一卫 73.72//35020 2581674 未售
+B栋二单元 804 21 8 两房两厅一卫 73.72//34880 2571354 未售
+B栋二单元 704 21 7 两房两厅一卫 73.72//34740 2561033 未售
+B栋二单元 604 21 6 两房两厅一卫 73.72//34600 2550712 未售
+B栋二单元 504 21 5 两房两厅一卫 73.72//34500 2543340 未售
+B栋二单元 404 21 4 两房两厅一卫 73.72//34410 2536705 未售
+B栋二单元 2105 21 21 两房两厅一卫 73.72//37420 2758602 未售
+B栋二单元 2005 21 20 两房两厅一卫 73.72//37090 2734275 未售
+B栋二单元 1905 21 19 两房两厅一卫 73.72//36790 2712159 未售
+B栋二单元 1805 21 18 两房两厅一卫 73.72//36580 2696678 未售
+B栋二单元 1705 21 17 两房两厅一卫 73.72//36360 2680459 未售
+B栋二单元 1605 21 16 两房两厅一卫 73.72//36180 2667190 未售
+B栋二单元 1505 21 15 两房两厅一卫 73.72//36010 2654657 未售
+B栋二单元 1405 21 14 两房两厅一卫 73.72//35830 2641388 未售
+B栋二单元 1305 21 13 两房两厅一卫 73.72//35650 2628118 未售
+B栋二单元 1205 21 12 两房两厅一卫 73.72//35470 2614848 未售
+B栋二单元 1105 21 11 两房两厅一卫 73.72//35300 2602316 未售
+B栋二单元 1005 21 10 两房两厅一卫 73.72//35160 2591995 未售
+B栋二单元 905 21 9 两房两厅一卫 73.72//35020 2581674 未售
+B栋二单元 805 21 8 两房两厅一卫 73.72//34880 2571354 未售
+B栋二单元 705 21 7 两房两厅一卫 73.72//34740 2561033 未售
+B栋二单元 605 21 6 两房两厅一卫 73.72//34600 2550712 未售
+B栋二单元 505 21 5 两房两厅一卫 73.72//34500 2543340 未售
+B栋二单元 405 21 4 两房两厅一卫 73.72//34410 2536705 未售
+B栋二单元 2106 21 21 一房一厅一卫 60.34//37050 2235597 未售
+B栋二单元 2006 21 20 一房一厅一卫 60.34//36720 2215685 未售
+B栋二单元 1906 21 19 一房一厅一卫 60.34//36430 2198186 未售
+B栋二单元 1806 21 18 一房一厅一卫 60.34//36210 2184911 未售
+B栋二单元 1706 21 17 一房一厅一卫 60.34//35990 2171637 未售
+B栋二单元 1606 21 16 一房一厅一卫 60.34//35810 2160775 未售
+B栋二单元 1506 21 15 一房一厅一卫 60.34//35640 2150518 未售
+B栋二单元 1406 21 14 一房一厅一卫 60.34//35460 2139656 未售
+B栋二单元 1306 21 13 一房一厅一卫 60.34//35280 2128795 未售
+B栋二单元 1206 21 12 一房一厅一卫 60.34//35100 2117934 未售
+B栋二单元 1106 21 11 一房一厅一卫 60.34//34930 2107676 未售
+B栋二单元 1006 21 10 一房一厅一卫 60.34//34790 2099229 未售
+B栋二单元 906 21 9 一房一厅一卫 60.34//34650 2090781 未售
+B栋二单元 806 21 8 一房一厅一卫 60.34//34510 2082333 未售
+B栋二单元 706 21 7 一房一厅一卫 60.34//34370 2073886 未售
+B栋二单元 606 21 6 一房一厅一卫 60.34//34230 2065438 未售
+B栋二单元 506 21 5 一房一厅一卫 60.34//34140 2060008 未售
+B栋二单元 406 21 4 一房一厅一卫 60.34//34040 2053974 未售
+B栋二单元 2107 21 21 两房一厅一卫 68.64//37030 2541739 未售
+B栋二单元 2007 21 20 两房一厅一卫 68.64//36700 2519088 未售
+B栋二单元 1907 21 19 两房一厅一卫 68.64//36410 2499182 未售
+B栋二单元 1807 21 18 两房一厅一卫 68.64//36190 2484082 未售
+B栋二单元 1707 21 17 两房一厅一卫 68.64//35970 2468981 未售
+B栋二单元 1607 21 16 两房一厅一卫 68.64//35800 2457312 未售
+B栋二单元 1507 21 15 两房一厅一卫 68.64//35620 2444957 未售
+B栋二单元 1407 21 14 两房一厅一卫 68.64//35440 2432602 未售
+B栋二单元 1307 21 13 两房一厅一卫 68.64//35260 2420246 未售
+B栋二单元 1207 21 12 两房一厅一卫 68.64//35090 2408578 未售
+B栋二单元 1107 21 11 两房一厅一卫 68.64//34910 2396222 未售
+B栋二单元 1007 21 10 两房一厅一卫 68.64//34770 2386613 未售
+B栋二单元 907 21 9 两房一厅一卫 68.64//34630 2377003 未售
+B栋二单元 807 21 8 两房一厅一卫 68.64//34490 2367394 未售
+B栋二单元 707 21 7 两房一厅一卫 68.64//34360 2358470 未售
+B栋二单元 607 21 6 两房一厅一卫 68.64//34220 2348861 未售
+B栋二单元 507 21 5 两房一厅一卫 68.64//34120 2341997 未售
+B栋二单元 407 21 4 两房一厅一卫 68.64//34020 2335133 未售
+B栋二单元 2108 21 21 两房一厅一卫 67.51//37130 2506646 未售
+B栋二单元 2008 21 20 两房一厅一卫 67.51//36800 2484368 未售
+B栋二单元 1908 21 19 两房一厅一卫 67.51//36510 2464790 未售
+B栋二单元 1808 21 18 两房一厅一卫 67.51//36290 2449938 未售
+B栋二单元 1708 21 17 两房一厅一卫 67.51//36070 2435086 未售
+B栋二单元 1608 21 16 两房一厅一卫 67.51//35900 2423609 未售
+B栋二单元 1508 21 15 两房一厅一卫 67.51//35720 2411457 未售
+B栋二单元 1408 21 14 两房一厅一卫 67.51//35540 2399305 未售
+B栋二单元 1308 21 13 两房一厅一卫 67.51//35360 2387154 未售
+B栋二单元 1208 21 12 两房一厅一卫 67.51//35180 2375002 未售
+B栋二单元 1108 21 11 两房一厅一卫 67.51//35010 2363525 未售
+B栋二单元 1008 21 10 两房一厅一卫 67.51//34870 2354074 未售
+B栋二单元 908 21 9 两房一厅一卫 67.51//34730 2344622 未售
+B栋二单元 808 21 8 两房一厅一卫 67.51//34590 2335171 未售
+B栋二单元 708 21 7 两房一厅一卫 67.51//34450 2325720 未售
+B栋二单元 608 21 6 两房一厅一卫 67.51//34320 2316943 未售
+B栋二单元 508 21 5 两房一厅一卫 67.51//34220 2310192 未售
+B栋二单元 408 21 4 两房一厅一卫 67.51//34120 2303441 未售
+B栋二单元 2109 21 21 一房一厅一卫 60.34//37080 2237407 未售
+B栋二单元 2009 21 20 一房一厅一卫 60.34//36750 2217495 未售
+B栋二单元 1909 21 19 一房一厅一卫 60.34//36450 2199393 未售
+B栋二单元 1809 21 18 一房一厅一卫 60.34//36240 2186722 未售
+B栋二单元 1709 21 17 一房一厅一卫 60.34//36020 2173447 未售
+B栋二单元 1609 21 16 一房一厅一卫 60.34//35840 2162586 未售
+B栋二单元 1509 21 15 一房一厅一卫 60.34//35660 2151724 未售
+B栋二单元 1409 21 14 一房一厅一卫 60.34//35490 2141467 未售
+B栋二单元 1309 21 13 一房一厅一卫 60.34//35310 2130605 未售
+B栋二单元 1209 21 12 一房一厅一卫 60.34//35130 2119744 未售
+B栋二单元 1109 21 11 一房一厅一卫 60.34//34950 2108883 未售
+B栋二单元 1009 21 10 一房一厅一卫 60.34//34820 2101039 未售
+B栋二单元 909 21 9 一房一厅一卫 60.34//34680 2092591 未售
+B栋二单元 809 21 8 一房一厅一卫 60.34//34540 2084144 未售
+B栋二单元 709 21 7 一房一厅一卫 60.34//34400 2075696 未售
+B栋二单元 609 21 6 一房一厅一卫 60.34//34260 2067248 未售
+B栋二单元 509 21 5 一房一厅一卫 60.34//34160 2061214 未售
+B栋二单元 409 21 4 一房一厅一卫 60.34//34060 2055180 未售
+小计 21475.08 35500 762357077 均价35500
+![Image 1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 2](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 3](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 4](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 5](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 6](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 7](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 8](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 9](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 10](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 11](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 12](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 13](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 14](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 15](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 16](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 17](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 18](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 19](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 20](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 21](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 22](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 23](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 24](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 25](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 26](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 27](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 28](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 29](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 30](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 31](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 32](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 33](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 34](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 35](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 36](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 37](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 38](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 39](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 40](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 41](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 42](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 43](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 44](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 45](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 46](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 47](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 48](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 49](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 50](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 51](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 52](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 53](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 54](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 55](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 56](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 57](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 58](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 59](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 60](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 61](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 62](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 63](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 64](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 65](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 66](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 67](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 68](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 69](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 70](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 71](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 72](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 73](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 74](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 75](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 76](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 77](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 78](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 79](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 80](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 81](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 82](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 83](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 84](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 85](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 86](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 87](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 88](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 89](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 90](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 91](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 92](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 93](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 94](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 95](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 96](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 97](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 98](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 99](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 100](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 101](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 102](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 103](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 104](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 105](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 106](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 107](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 108](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 109](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 110](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 111](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 112](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 113](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 114](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 115](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 116](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 117](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 118](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 119](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 120](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 121](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 122](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 123](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 124](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 125](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 126](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 127](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 128](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 129](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 130](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 131](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 132](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 133](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 134](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 135](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 136](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 137](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 138](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 139](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 140](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 141](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 142](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 143](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 144](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 145](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 146](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 147](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 148](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 149](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 150](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 151](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 152](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 153](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 154](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 155](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 156](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 157](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 158](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 159](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 160](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 161](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 162](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 163](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 164](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 165](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 166](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 167](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 168](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 169](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 170](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 171](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 172](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 173](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 174](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 175](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 176](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 177](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 178](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 179](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 180](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 181](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 182](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 183](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 184](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 185](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 186](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 187](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 188](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 189](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 190](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 191](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 192](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 193](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 194](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 195](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 196](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 197](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 198](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 199](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 200](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 201](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 202](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 203](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 204](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 205](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 206](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 207](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 208](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 209](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 210](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 211](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 212](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 213](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 214](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 215](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 216](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 217](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)![Image 218](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/a9581a41-9326-4953-8cd2-8b99644e10ca_html_f6dcee4dfa07852d.png)  
+
+* * *
+
+# [Sheet 2: _商业_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/201912/1adfdc9ec11645528279822879fdab79/files/3b6ecb844a6c4185ba551d8a37b0498b.xlsx)
+海南盛秦农业开发有限公司商品房销售价目表
+楼盘（项目）名称：三亚景园城 销售企业名称：海南盛秦农业开发有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑面积（米²）****毛坯价 （元/米²）****毛坯总价（元/米²）****装修价 （元/米²）****房屋销售总价（元/套）****销售状态****备注**
+B栋 01 21 1 商业 59 64985 3834115/3834115 未售
+B栋 02 21 1 商业 62.63 64725 4053726/4053726 未售
+B栋 03 21 1 商业 110.56 65181 7206411/7206411 未售
+B栋 04 21 1 商业 73.72 64855 4781110/4781110 未售
+B栋 05 21 1 商业 83.61 64725 5411657/5411657 未售
+B栋 06 21 1 商业 81.55 64725 5278323/5278323 未售
+B栋 07 21 1 商业 145.71 65376 9525936/9525936 未售
+B栋 08 21 1 商业 92.75 65181 6045537/6045537 未售
+B栋 09 21 1 商业 140.07 65506 9175425/9175425 未售
+B栋 10 21 1 商业 108.42 65376 7088065/7088065 未售
+B栋 11 21 1 商业 79.02 65506 5176284/5176284 未售
+B栋 01 21 2 商业 103.33 56067 5793403/5793403 未售
+B栋 02 21 2 商业 88.75 56067 4975946/4975946 未售
+B栋 03 21 2 商业 160.54 56178 9018816/9018816 未售
+B栋 04 21 2 商业 139.4 56011 7807933/7807933 未售
+B栋 05 21 2 商业 85.64 55508 4753705/4753705 未售
+B栋 06 21 2 商业 95.19 55676 5299798/5299798 未售
+B栋 07 21 2 商业 64.23 55676 3576069/3576069 未售
+B栋 08 21 2 商业 64.18 55676 3573285/3573285 未售
+B栋 09 21 2 商业 95.86 55899 5358478/5358478 未售
+B栋 10 21 2 商业 77.54 55899 4334408/4334408 未售
+B栋 11 21 2 商业 116.57 55251 6440609/6440609 未售
+B栋 12 21 2 商业 81.26 55620 4519681/4519681 未售
+B栋 13 21 2 商业 66.13 55788 3689260/3689260 未售
+B栋 14 21 2 商业 108.85 56178 6114975/6114975 未售
+小计 2384.51 142832955 均价59900

@@ -1,0 +1,44 @@
+Title: d86cdb365f8949538c75e1ac211094e8.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202403/03788bf997154d04b4169655d107f926/files/d86cdb365f8949538c75e1ac211094e8.xlsx
+
+Published Time: Fri, 01 Mar 2024 03:02:26 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[Sheet2](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202403/03788bf997154d04b4169655d107f926/files/d86cdb365f8949538c75e1ac211094e8.xlsx)  
+[Sheet4](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202403/03788bf997154d04b4169655d107f926/files/d86cdb365f8949538c75e1ac211094e8.xlsx)
+
+* * *
+
+# [Sheet 1: _Sheet2_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202403/03788bf997154d04b4169655d107f926/files/d86cdb365f8949538c75e1ac211094e8.xlsx)
+三亚恒森实业投资有限公司商品住宅销售价目表
+楼盘（项目）名称：海岸名都 销售企业名称：三亚恒森实业投资有限公司
+幢号 房号 房屋总层 房屋楼层 户型 建筑面积  
+(米²)毛坯价  
+(元/米²)毛坯总价  
+(元)装修价  
+(元/米²)房屋销售总价  
+(元/套)销售状态 备注
+B B-2606 28 26 两房两厅一卫 97.32 37880.00 3686482 已认购
+小计 97.32 37880.00 3686482
+
+* * *
+
+# [Sheet 2: _Sheet4_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202403/03788bf997154d04b4169655d107f926/files/d86cdb365f8949538c75e1ac211094e8.xlsx)
+附件2
+三亚恒森实业投资有限公司商品住宅销售价目表
+楼盘（项目）名称：海岸名都 销售企业名称：三亚恒森实业投资有限公司
+**幢号****房号****房屋总层****房屋楼层****户型****建筑面积  
+(米²)****毛坯价  
+(元/米²)****毛坯总价  
+(元)****装修价  
+(元/米²)****房屋销售总价  
+(元/套)****销售状态****备注**
+B B-2606 28 26 两房两厅一卫 97.32 37880.00 3686482 已认购
+小计 97.32 37880.00 3686482

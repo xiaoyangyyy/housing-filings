@@ -1,0 +1,41 @@
+Title: a2c29f233a6c4b998b05705e58d198e9.xls
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202101/635afe139f10408ab30b7da39f6d3a00/files/a2c29f233a6c4b998b05705e58d198e9.xls
+
+Published Time: Wed, 12 Jan 2022 07:57:58 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[住宅](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202101/635afe139f10408ab30b7da39f6d3a00/files/a2c29f233a6c4b998b05705e58d198e9.xls)  
+[Sheet1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202101/635afe139f10408ab30b7da39f6d3a00/files/a2c29f233a6c4b998b05705e58d198e9.xls)
+
+* * *
+
+# [Sheet 1: _住宅_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202101/635afe139f10408ab30b7da39f6d3a00/files/a2c29f233a6c4b998b05705e58d198e9.xls)
+附件2
+三亚鹰君置业有限公司新建商品住宅销售价目表
+楼盘（项目）名称： 碧海蓝天三期C1.C2栋 销售企业名称：三亚志博营销策划有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑 面积（㎡）****毛坯价  
+（元/平方米）****毛坯总价  
+（元）****装修价  
+（元/平方米）****房屋销售总价(元/套）****销售状态****备注**
+C2 1009 31 10 一房一厅一卫 117.89//22055 2,600,064 未售
+117.89 均价 22,055 2600064
+
+* * *
+
+# [Sheet 2: _Sheet1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202101/635afe139f10408ab30b7da39f6d3a00/files/a2c29f233a6c4b998b05705e58d198e9.xls)
+附件2
+三亚鹰君置业有限公司商品住宅销售价目表
+楼盘（项目）名称： 碧海蓝天三期C1.C2栋 销售企业名称：三亚志博营销策划有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑 面积（㎡）****毛坯价  
+（元/平方米）****毛坯总价  
+（元）****装修价  
+（元/平方米）****房屋销售总价(元/套）****销售状态****备注**
+C2 1009 31 10 一房一厅一卫 117.89//22055 2,600,064 未售
+小计 117.89 均价 22,055 2600064 备案价：22055

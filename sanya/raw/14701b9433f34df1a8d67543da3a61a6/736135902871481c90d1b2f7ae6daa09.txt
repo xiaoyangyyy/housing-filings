@@ -1,0 +1,35 @@
+Title: 736135902871481c90d1b2f7ae6daa09.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202203/14701b9433f34df1a8d67543da3a61a6/files/736135902871481c90d1b2f7ae6daa09.xlsx
+
+Published Time: Thu, 10 Mar 2022 03:38:28 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[Sheet1](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202203/14701b9433f34df1a8d67543da3a61a6/files/736135902871481c90d1b2f7ae6daa09.xlsx)  
+[Sheet2](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202203/14701b9433f34df1a8d67543da3a61a6/files/736135902871481c90d1b2f7ae6daa09.xlsx)
+
+* * *
+
+# [Sheet 1: _Sheet1_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202203/14701b9433f34df1a8d67543da3a61a6/files/736135902871481c90d1b2f7ae6daa09.xlsx)
+附件2
+海南中嘉房地产开发有限公司住宅销售价目表
+楼盘（项目）名称：南新凤凰住宅区A区（富春山居）一期 销售企业名称：三亚良知房地产营销策划有限公司
+**幢号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价 （元/㎡）****毛坯总价（元）****装修价 （元/㎡）****房屋销售总价（元/套）****销售状态****备注**
+10-2 1402 16 14 2房2厅1卫 83.42//16783 1400000 未售
+小计 83.42 1400000 均价16783
+
+* * *
+
+# [Sheet 2: _Sheet2_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202203/14701b9433f34df1a8d67543da3a61a6/files/736135902871481c90d1b2f7ae6daa09.xlsx)
+附件2
+海南中嘉房地产开发有限公司住宅销售价目表
+楼盘（项目）名称：南新凤凰住宅区A区（富春山居）一期 销售企业名称：三亚良知房地产营销策划有限公司
+**幢号****房号****房屋总层****房屋楼层****户型****建筑面积（㎡）****毛坯价 （元/㎡）****毛坯总价（元）****装修价 （元/㎡）****房屋销售总价（元/套）****销售状态****备注**
+10-2 1402 16 14 2房2厅1卫 83.42//16783 1400000 未售
+小计 83.42 1400000 均价16783

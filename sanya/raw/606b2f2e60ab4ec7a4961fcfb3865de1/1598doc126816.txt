@@ -1,0 +1,71 @@
+Title: 1598doc126816.xls
+
+URL Source: https://fg.sanya.gov.cn/attachment/cmsfile/fgwsite/wjgggs/201801/daofile/1598doc126816.xls
+
+Published Time: Fri, 12 Jan 2018 09:02:15 GMT
+
+Number of Pages: 3
+
+Markdown Content:
+* * *
+
+# Overview
+
+[Sheet1](https://fg.sanya.gov.cn/attachment/cmsfile/fgwsite/wjgggs/201801/daofile/1598doc126816.xls)  
+[Sheet2](https://fg.sanya.gov.cn/attachment/cmsfile/fgwsite/wjgggs/201801/daofile/1598doc126816.xls)  
+[Sheet3](https://fg.sanya.gov.cn/attachment/cmsfile/fgwsite/wjgggs/201801/daofile/1598doc126816.xls)
+
+* * *
+
+# [Sheet 1: _Sheet1_](https://fg.sanya.gov.cn/attachment/cmsfile/fgwsite/wjgggs/201801/daofile/1598doc126816.xls)
+**三亚仁恒置业公司新建商品房销售价目表**
+**楼盘（项目）名称：仁恒海棠湾****销售企业名称：三亚仁恒置业有限公司**
+**序号****幢号****单元****房号****房屋用途****建筑结构****房屋总层****房屋楼层****装修状态****户型****建筑面积（㎡）****套内建筑面积（㎡）****公摊建筑面积（㎡）****销售单价(按套内面积)（元/㎡）****房屋销售价格（元/套）****销售状态****备 注**
+1 17/17 产权式酒店 框架结构 3 3 毛坯 C 223.02 223.02 0 174,420.04 38,899,158 未售
+2 159/159 产权式酒店 框架结构 3 3 毛坯 A 88.92 88.92 0 146,416.98 13,019,398 未售
+3 162/162 产权式酒店 框架结构 3 3 毛坯 A 88.92 88.92 0 145,245.51 12,915,231 未售
+4 163/163 产权式酒店 框架结构 3 3 毛坯 A 88.92 88.92 0 145,245.51 12,915,231 未售
+小计 489.78 77,749,018 均价158743
+
+* * *
+
+# [Sheet 2: _Sheet2_](https://fg.sanya.gov.cn/attachment/cmsfile/fgwsite/wjgggs/201801/daofile/1598doc126816.xls)
+89 1225 14 89 1225 14
+90 1600 18 78 1600 21
+154 2404 16 154 2404 16
+161 2500 16 125 2400 19
+223 3396 15
+274 4300 16
+275 11100 40
+514 13000 25
+154 2404 16 154 2404 16
+451 2800 6 451 2800 6
+223 3396 15 223 3396 15
+666 4000 6 666 4000 6
+275 11100 40 275 11100 40
+1343 10000 7 1343 10000 7
+
+81 9,285,277
+126 7,470,266
+127 7,470,266
+39 18,077,447
+185 14,090,582
+183 14,090,582
+193 11,156,642
+9 47,522,021
+159 11,519,398
+
+* * *
+
+# [Sheet 3: _Sheet3_](https://fg.sanya.gov.cn/attachment/cmsfile/fgwsite/wjgggs/201801/daofile/1598doc126816.xls)
+42
+23
+
+2
+7
+8
+11
+15
+16
+19
+196

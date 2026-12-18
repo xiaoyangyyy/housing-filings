@@ -1,0 +1,35 @@
+Title: 37ce4ca270a3479ba0ac612ebb63cdbf.xlsx
+
+URL Source: https://fg.sanya.gov.cn/fgwsite/jgsfxx/202009/2569f85c40a2484b855c96e4cf8a90e8/files/37ce4ca270a3479ba0ac612ebb63cdbf.xlsx
+
+Published Time: Wed, 14 Oct 2020 17:18:52 GMT
+
+Number of Pages: 2
+
+Markdown Content:
+* * *
+
+# Overview
+
+[Sheet2](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202009/2569f85c40a2484b855c96e4cf8a90e8/files/37ce4ca270a3479ba0ac612ebb63cdbf.xlsx)  
+[Sheet3](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202009/2569f85c40a2484b855c96e4cf8a90e8/files/37ce4ca270a3479ba0ac612ebb63cdbf.xlsx)
+
+* * *
+
+# [Sheet 1: _Sheet2_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202009/2569f85c40a2484b855c96e4cf8a90e8/files/37ce4ca270a3479ba0ac612ebb63cdbf.xlsx)
+三亚仁恒置业公司商品房销售价目表
+楼盘（项目）：仁恒海棠湾 销售企业名称：三亚仁恒置业有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑 面积（㎡）****毛坯价(元）****毛坯总价（元）****装修价（元）****房屋销售总价（元）****销售状态****备注**
+10 10 3 3 D 275.99 197,182 54,420,235/54,420,235 退房重新备案
+22 22 3 3 C 223.02 174,420 38,899,158/38,899,158 退房重新备案
+小计 499.01 93,319,393 均价187009
+
+* * *
+
+# [Sheet 2: _Sheet3_](https://fg.sanya.gov.cn/fgwsite/jgsfxx/202009/2569f85c40a2484b855c96e4cf8a90e8/files/37ce4ca270a3479ba0ac612ebb63cdbf.xlsx)
+**三亚仁恒置业公司新建商品房销售价目表**
+楼盘（项目）：仁恒海棠湾 销售企业名称：三亚仁恒置业有限公司
+**楼号****房号****房屋总层****房屋楼层****户型****建筑 面积（㎡）****毛坯价****毛坯总价****装修价****房屋销售总价****销售状态****备注**
+**（元/平方米）****（元）****（元/平方米）**
+10 10 3 3 5房2厅6卫 275.99 197,182 54,420,235/54,420,235 退房重新备案
+22 22 3 3 3房2厅4卫 223.02 174,420 38,899,158/38,899,158 退房重新备案
